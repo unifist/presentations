@@ -1,0 +1,17 @@
+/* A click is a beat: what it shows fades in, what it hides fades out */
+.slidev-page .slidev-vclick-target {
+  transition: opacity var(--unum-fade-in) ease;
+}
+
+.slidev-page .slidev-vclick-target.slidev-vclick-hidden {
+  transition-duration: var(--unum-fade-out);
+}
+
+.slidev-page .slidev-vclick-target.small {
+  transition-duration: var(--unum-fade-small);
+}
+
+/* Held still while a beat is set back to replay it */
+.unum-still .slidev-page .slidev-vclick-target {
+  transition: none;
+}
