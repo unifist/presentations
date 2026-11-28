@@ -104,12 +104,20 @@ test('up', async () => {
 
   expect(nav.prev).toHaveBeenCalledTimes(1)
 
-  // The first beat of a slide has nothing to replay, the next press goes back
+  // The first beat of a slide replays by drawing the slide again
+  const page = document.createElement('div')
+  page.className = 'slidev-page-2'
+  const drawn: string[] = []
+  Object.defineProperty(page, 'offsetHeight', { get: () => { drawn.push(page.style.display); return 0 } })
+  document.body.append(page)
+
   nav.clicks.value = 0
   nav.went.length = 0
   await wait(1000)
   await press(up)
 
+  expect(drawn).toEqual(['none'])
+  expect(page.style.display).toBe('')
   expect(nav.went).toEqual([])
   expect(nav.prev).toHaveBeenCalledTimes(1)
 

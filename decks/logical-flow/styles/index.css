@@ -1,0 +1,249 @@
+/* Where Logical Flow's own pictures and words go */
+
+/* Words beside the spine */
+.slidev-layout.beside {
+  padding-right: calc(100% - var(--unum-margin) - 540px);
+}
+
+.slidev-layout.beside ul {
+  padding-left: 28px;
+}
+
+.slidev-layout.beside li {
+  font-size: var(--unum-small);
+}
+
+.slidev-layout.mosaic h1 {
+  width: 600px;
+}
+
+.slidev-layout.mosaic p.intro {
+  position: absolute;
+  top: 270px;
+  left: var(--unum-margin);
+  width: 540px;
+  color: var(--unum-grey);
+  font-size: var(--unum-aside);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.slidev-layout.mosaic p.name {
+  position: absolute;
+  top: 380px;
+  left: var(--unum-margin);
+  width: 560px;
+}
+
+/* A turn around the Galaxy Mosaic */
+.slidev-layout.turn h1 {
+  width: 600px;
+}
+
+.slidev-layout.turn .stage {
+  position: absolute;
+  top: 170px;
+  left: var(--unum-margin);
+  font-size: var(--unum-closing);
+  font-weight: 600;
+}
+
+.slidev-layout.turn :is(.stage-before, .stage-after) {
+  position: absolute;
+  top: 226px;
+  left: var(--unum-margin);
+  width: 540px;
+  color: var(--unum-grey);
+  font-size: var(--unum-aside);
+  line-height: 1.4;
+}
+
+.slidev-layout.turn .stage-after {
+  top: 520px;
+}
+
+.slidev-layout.turn ul {
+  position: absolute;
+  top: 350px;
+  left: var(--unum-margin);
+  width: 540px;
+  padding-left: 28px;
+}
+
+.slidev-layout.turn li {
+  font-size: var(--unum-small);
+}
+
+.slidev-layout.close {
+  padding-top: var(--unum-caption-top);
+  gap: 12px;
+}
+
+/* A chain of Terms, what it gets us, and the close */
+.slidev-layout .chain {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  width: 1120px;
+}
+
+.chain-link { flex: 1 }
+.chain-term { font-size: var(--unum-statement); font-weight: 600; line-height: 1.1 }
+.chain-meaning { margin-top: 8px; color: var(--unum-grey); font-size: var(--unum-small); line-height: 1.35 }
+.chain-arrow { padding-top: 2px; color: var(--unum-grey); font-size: var(--unum-statement) }
+
+.slidev-layout .outcomes {
+  position: absolute;
+  top: 390px;
+  left: var(--unum-margin);
+  width: 1100px;
+}
+
+.slidev-layout .outcomes li { margin: 0; line-height: 1.6 }
+
+/* Steps drawn as long as they take */
+.slidev-layout .timeline {
+  position: absolute;
+  left: var(--unum-margin);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 1120px;
+}
+
+.timeline-title {
+  color: var(--unum-grey);
+  font-size: var(--unum-heading);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.timeline-row ~ .timeline-title { margin-top: 14px }
+.timeline-row { display: flex; align-items: center; gap: 16px }
+.timeline-parts { display: flex; gap: 4px }
+.timeline-total { font-size: var(--unum-note); font-weight: 600 }
+
+.timeline-part {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  height: 44px;
+  padding-left: 10px;
+  overflow: hidden;
+  border-radius: 6px;
+  font-size: var(--unum-detail);
+  white-space: nowrap;
+}
+
+.slidev-layout .timeline .timeline-note {
+  margin-top: 6px;
+  color: var(--unum-grey);
+  font-size: var(--unum-detail);
+}
+
+/* Piles of Issues */
+.slidev-layout .panel {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.panel-heading {
+  margin-bottom: 10px;
+  color: var(--unum-grey);
+  font-size: var(--unum-heading);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.panel.tight .panel-heading { letter-spacing: 0.1em }
+.panel-work { display: flex; align-items: center; gap: 12px; color: var(--unum-grey); font-size: var(--unum-detail) }
+.panel-work .panel-total { margin-left: 8px; color: var(--unum-white); font-size: var(--unum-aside); font-weight: 600 }
+.slidev-layout .panel.big { gap: 14px }
+.panel.big .panel-heading { margin-bottom: 12px }
+.panel.big .panel-work { font-size: 20px }
+.panel.big > .panel-total { font-size: var(--unum-note); font-weight: 600 }
+
+.shelf { display: flex; align-items: flex-start; gap: 20px }
+.big .shelf { gap: 24px }
+
+.pile { display: grid; gap: 6px }
+.pile > div { border-radius: 5px }
+.pile.large { gap: 8px }
+.pile.large > div { border-radius: 7px }
+
+.bucket { position: relative; border: 2px solid var(--unum-orange); border-radius: 10px }
+
+/* A bar a week */
+.slidev-layout :is(.week-regular, .week-unsolved, .week-spark) {
+  position: absolute;
+  width: 96px;
+  transform-origin: bottom;
+}
+
+.week-regular { background: var(--unum-muted) }
+.week-unsolved { background: var(--unum-red) }
+.week-spark { background: var(--unum-red) }
+.week-unsolved, .week-regular.top { border-radius: 6px 6px 0 0 }
+
+.slidev-layout :is(.week-steps, .week-count, .week-name, .bucket-count, .bucket-name, .bucket-action-name) {
+  position: absolute;
+  width: 96px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.slidev-layout :is(.week-steps, .week-count, .bucket-count) { font-size: var(--unum-aside); font-weight: 600 }
+.slidev-layout :is(.week-name, .bucket-name, .bucket-action-name) { color: var(--unum-grey); font-size: var(--unum-detail) }
+.slidev-layout .week-name { top: 610px }
+
+.slidev-layout .week-axis {
+  position: absolute;
+  top: 648px;
+  left: var(--unum-margin);
+  width: 1120px;
+  height: 2px;
+  background: var(--unum-dim);
+}
+
+.slidev-layout .week-note {
+  position: absolute;
+  top: 662px;
+  left: 800px;
+  width: 400px;
+  color: var(--unum-grey);
+  font-size: var(--unum-detail);
+  text-align: right;
+}
+
+.slidev-layout .added-line {
+  position: absolute;
+  top: 300px;
+  left: 477px;
+  height: 330px;
+  border-left: 2px dashed var(--unum-green);
+}
+
+.slidev-layout .added {
+  position: absolute;
+  top: 300px;
+  left: 489px;
+  color: var(--unum-green);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Buckets that fill and drain, and the Actions under them */
+.slidev-layout .bucket-item { position: absolute; width: 96px; height: 10px }
+
+.slidev-layout :is(.bucket-action, .bucket-flash) {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-right: 24px solid transparent;
+  border-bottom: 32px solid var(--unum-orange);
+  border-left: 24px solid transparent;
+}
+
+.slidev-layout .bucket-flash { border-bottom-color: var(--unum-white); opacity: 0 }

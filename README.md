@@ -7,8 +7,12 @@ the theme in `theme/` does it.
 | Where | What |
 |---|---|
 | `decks/<name>/slides.md` | A deck |
+| `decks/<name>/{components,lib,styles}` | Its kit: what it draws its own way |
 | `theme/` | What every deck shares: styles, components, keys |
 | `docs/presentation-format.md` | The standard |
+| `docs/logical-flow-kit.md` | Logical Flow's pictures and rules |
+
+The decks: `logical-flow`, the Unifist Unum Logical Flow, and `sample`, which shows the format.
 
 ## Working on it
 
@@ -19,10 +23,10 @@ make build
 ```
 
 ```bash
-make serve
+make serve DECK=logical-flow
 ```
 
-Then open http://presentations.localhost:3030/. `DECK` picks the deck (`make serve DECK=sample`), `PORT` the port, and
+Then open http://presentations.localhost:3030/. `DECK` picks the deck (the sample without it), `PORT` the port, and
 `make stop` stops it.
 
 ```bash

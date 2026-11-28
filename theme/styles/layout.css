@@ -7,6 +7,7 @@
 
 .slidev-layout {
   position: relative;
+  line-height: normal;
   box-sizing: border-box;
   height: 100%;
   padding: var(--unum-body-top) calc(100% - var(--unum-margin) - var(--unum-body-width)) 0 var(--unum-margin);

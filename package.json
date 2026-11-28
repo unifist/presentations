@@ -6,13 +6,15 @@
   "license": "MIT",
   "scripts": {
     "test": "vitest run --coverage",
-    "lint": "vue-tsc --noEmit && eslint theme test",
+    "lint": "vue-tsc --noEmit && eslint theme decks test",
     "dist": "for deck in decks/*/; do slidev build \"${deck}slides.md\" --out \"$PWD/dist/$(basename \"$deck\")\" || exit 1; done",
     "serve": "slidev --remote --port 3030"
   },
   "dependencies": {
     "@slidev/cli": "53.1.0",
+    "@fontsource/cormorant-garamond": "^5.2.0",
     "@slidev/client": "53.1.0",
+    "@slidev/parser": "53.1.0",
     "@slidev/types": "53.1.0",
     "vue": "^3.5.44"
   },

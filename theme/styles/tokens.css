@@ -1,16 +1,18 @@
 /* Every color, font, size, time and position a deck uses */
 :root {
-  /* Colors and fonts are placeholders until the style is made */
-  --unum-background: black;
-  --unum-white: white;
-  --unum-grey: gray;
-  --unum-green: green;
-  --unum-red: red;
-  --unum-orange: orange;
-  --unum-blue: dodgerblue;
-  --unum-yellow: gold;
-  --unum-purple: mediumpurple;
-  --unum-font: sans-serif;
+  --unum-background: #0D0B1E;
+  --unum-white: #F2EEE6;
+  --unum-grey: #A9A3C2;
+  --unum-faint: #6E6890;
+  --unum-muted: #4A4566;
+  --unum-dim: #2E2A4D;
+  --unum-green: #4CC38A;
+  --unum-red: #E5484D;
+  --unum-orange: #F2853A;
+  --unum-blue: #3FA8F0;
+  --unum-yellow: #F5C842;
+  --unum-purple: #A374F5;
+  --unum-font: 'Cormorant Garamond', Georgia, serif;
 
   /* Text sizes by role */
   --unum-cover: 92px;
@@ -20,9 +22,17 @@
   --unum-note: 30px;
   --unum-caption: 30px;
   --unum-takeaway: 30px;
-  --unum-label: 14px;
+  --unum-label: 13px;
   --unum-result: 26px;
   --unum-result-number: 84px;
+  --unum-claim: 38px;
+  --unum-closing: 34px;
+  --unum-aside: 26px;
+  --unum-small: 24px;
+  --unum-detail: 18px;
+  --unum-heading: 14px;
+  --unum-minor: 22px;
+  --unum-minor-number: 56px;
 
   /* Timing */
   --unum-fade-in: 0.8s;

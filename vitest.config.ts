@@ -9,7 +9,7 @@ export default defineConfig({
     coverage: {
       provider: 'v8',
       all: true,
-      include: ['theme/**/*.ts', 'theme/**/*.vue'],
+      include: ['theme/**/*.{ts,vue}', 'decks/*/{lib,components}/*.{ts,vue}'],
       reporter: ['text'],
       thresholds: { lines: 100, functions: 100, branches: 100, statements: 100 }
     }

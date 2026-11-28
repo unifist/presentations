@@ -13,6 +13,17 @@ export interface BeatNav {
   go: (no: number, clicks?: number) => Promise<void>
 }
 
+// Hides the Slide for an instant, so everything on it that moves starts over
+function restart(slide: number) {
+  document.querySelectorAll<HTMLElement>(`.slidev-page-${slide}`).forEach(page => {
+    const { display } = page.style
+
+    page.style.display = 'none'
+    void page.offsetHeight
+    page.style.display = display
+  })
+}
+
 // Resolves once what just changed has been drawn
 function drawn() {
   return new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))
@@ -23,12 +34,12 @@ export function useBeats(nav: BeatNav) {
 
   watch([nav.currentSlideNo, nav.clicks], () => { started = Date.now() })
 
-  // Steps back one with motion held, then forward again, so the beat plays from its start
+  // A Slide's first beat starts over with the Slide. A click is stepped back with motion held, then forward again.
   async function replay() {
     const slide = nav.currentSlideNo.value
     const clicks = nav.clicks.value
 
-    if (clicks <= nav.clicksStart.value) return
+    if (clicks <= nav.clicksStart.value) return restart(slide)
 
     document.documentElement.classList.add('unum-still')
     await nav.go(slide, clicks - 1)

@@ -1,0 +1,595 @@
+[
+ {
+  "board": "Unifist Unum Logical Flow",
+  "words": [
+   "Unifist Unum Logical Flow"
+  ]
+ },
+ {
+  "board": "Unifist Unum Mission",
+  "words": [
+   "Unifist Unum Mission",
+   "To work together with an external executive function instead of centralized leadership.",
+   "We want to figure out how to get shit done working together without having to answer to a boss, only to each other."
+  ]
+ },
+ {
+  "board": "The Problem",
+  "words": [
+   "The Problem",
+   "The rich get rich because they own the infrastructure and thus reap the growth inherent to the world.",
+   "In \"Own the Fucking Shovel\" we showed they create infrastructure to create efficiency and then keep those efficiency gains for themselves.",
+   "To solve this we have to own the infrastructure."
+  ]
+ },
+ {
+  "board": "The Process",
+  "words": [
+   "The Process",
+   "This efficient growth inherent to the world comes from standardization.",
+   "In \"The Gift of the Machine\" we showed standards lower transaction costs. Technology lowers operational costs.",
+   "We also showed the ownership of ideas, of standards further enriches the rich."
+  ]
+ },
+ {
+  "board": "The Solution",
+  "words": [
+   "The Solution",
+   "We must make new standards and technologies that put infrastructure back into our hands.",
+   "We're not taking anything over. We're creating something new, something for ourselves, by ourselves and of ourselves.",
+   "Unifist Unum is those standards and technologies."
+  ]
+ },
+ {
+  "board": "The Implementation",
+  "words": [
+   "The Implementation",
+   "Our technologies and standards must replace the boss with us working together:",
+   "Organic",
+   "- Start from us, using standards to work together.",
+   "Fruitful",
+   "- Rewards are efficiency, lowering costs and complexity.",
+   "Cumulative",
+   "- Lead to other Technologies and Standards.",
+   "Informative",
+   "- Language/Writing reduce friction of communication.",
+   "Cooperative",
+   "- Infrastructure connects us, sharing work.",
+   "Independent",
+   "- Unique flow to logically map onto existing/competing infrastructure.",
+   "We must work together like a boss, an external executive function."
+  ]
+ },
+ {
+  "board": "The Galaxy Mosaic",
+  "words": [
+   "The Galaxy Mosaic",
+   "This lays out the logical framework of that external executive function used by the Unifist Unum.",
+   "The logical flow is called the Galaxy Mosaic."
+  ]
+ },
+ {
+  "board": "Terminology",
+  "words": [
+   "Terminology",
+   "The Goal of Unifist Unum is to determine what's universal to all people to allow us to all work together.",
+   "The ideas we find are known by many names, most of which come with baggage.",
+   "We use precise Terms in Unifist Unum so there's no confusion, and word for word, we can implement Terms in technology.",
+   "This is often not conducive to educating the masses.",
+   "We will introduce a Term by its precise name, show a common equivalent, and then use that equivalent going forward."
+  ]
+ },
+ {
+  "board": "Unifist, Unum and Entity",
+  "words": [
+   "Unifist, Unum and Entity",
+   "A Unifist is a Person who knows the standards and technologies to work together.",
+   "An Unum is a Group of them working together as a single Entity.",
+   "An Entity can be either, as either has agency.",
+   "The entire point of Unifist Unum is to give a Group the same agency as a Person, with no single Person calling the shots."
+  ]
+ },
+ {
+  "board": "Ground Up",
+  "words": [
+   "Ground Up",
+   "Unifist Unum is based entirely on the ground up shit not working.",
+   "It's not based on some ideology. It's not based on some grand vision. It's based on working systems that immediately deliver value to both the Group and its Members.",
+   "The first rule of Unifist Unum is every Entity, including the Group, should be getting back more than they're putting in.",
+   "No faith. No hope. No promises. It works out of the gate or we don't work at all."
+  ]
+ },
+ {
+  "board": "The shit bucket principle",
+  "words": [
+   "The shit bucket principle",
+   "We start with the shit bucket principle, literally.",
+   "The bare bones of any group is a list of things that aren't right and one person doing one process to make each right.",
+   "What we do to improve that process is separate specialized processes from that universal one.",
+   "We only do this if it is more efficient to do so."
+  ]
+ },
+ {
+  "board": "Cumulus",
+  "words": [
+   "Cumulus",
+   "Cumulus is the app that handles the shit bucket.",
+   "Handling the issues you can handle.",
+   "Exception",
+   "- Issues, what's gone wrong, problems, bugaboos."
+  ]
+ },
+ {
+  "board": "Scat",
+  "words": [
+   "Scat",
+   "In Cumulus, an Issue is called a Scat.",
+   "A funny word for shit, without swearing.",
+   "Just as the goal of a Scat is to be Flushed, the goal of an Issue is to be solved.",
+   "Something you gotta deal with, and then you don't have to deal with it anymore.",
+   "A Solution can have one or more Issues."
+  ]
+ },
+ {
+  "board": "Time",
+  "words": [
+   "Time",
+   "Once we solve more than one Issue at once, that's a sign of efficiency.",
+   "Consider shopping for groceries. Now you could go to the store each time you need something.",
+   "Say the store is a 10 min round trip, 5 min there and 5 back, and it takes one minute to shop for one item.",
+   "Each time you run out of these three items it takes 33 min, or 11 min each.",
+   "But if we bundle the shopping, it takes 13 min, or 4.3 min each.",
+   "Milk, bread and eggs as three Solutions",
+   "Round trip · 10 min",
+   "Round trip · 10 min",
+   "Round trip · 10 min",
+   "33 min",
+   "One Solution",
+   "Round trip · 10 min",
+   "13 min",
+   "Round trip · 10 min",
+   "1 minute per item",
+   "61%",
+   "less time: 33 → 13 minutes",
+   "We can get more shit done with less time.",
+   "Diagram: two timelines. Milk, bread and eggs as three Solutions: three 10-minute round trips, each followed by 1 minute of shopping, 33 minutes in all. As one Solution: one 10-minute round trip followed by 3 minutes of shopping, 13 minutes in all. 61% less time."
+  ]
+ },
+ {
+  "board": "Bucket",
+  "words": [
+   "Bucket",
+   "A Bucket allows us to group related Issues before solving them at once.",
+   "The other half of the shit bucket principle.",
+   "We create a Bucket from repeated Solutions with multiple Issues.",
+   "We see this efficiency already there, and we seek to improve it further."
+  ]
+ },
+ {
+  "board": "Steps",
+  "words": [
+   "Steps",
+   "Say we have a pile of 10 Issues, 3 of them groceries.",
+   "Without a Bucket, searching the pile costs a step per Issue, plus the Solution.",
+   "With a Bucket, Issues can be sorted at creation.",
+   "Bucketing is a step per Issue, plus the Solution.",
+   "No Bucket",
+   "10 to search + 1 Solution",
+   "11 steps",
+   "Bucket",
+   "3 to Bucket + 1 Solution",
+   "4 steps",
+   "64%",
+   "fewer steps: 11 → 4",
+   "Fewer steps, less cost.",
+   "Diagram: two piles of 10 Issues. No Bucket: all 10 Issues are searched, then 1 Solution, 11 steps. Bucket: the 3 grocery Issues sit in their own Bucket beside the other 7, so 3 to Bucket plus 1 Solution, 4 steps. 64% fewer steps."
+  ]
+ },
+ {
+  "board": "Stability for Others",
+  "words": [
+   "Stability for Others",
+   "Hardware Issues",
+   "Grocery Issues",
+   "Other Issues",
+   "By creating a Bucket for Groceries, we lessen Groceries' impact on the rest of the system.",
+   "Hardware search · 3 groceries in the pile",
+   "10 to search + 1 Solution",
+   "11 steps",
+   "Hardware search · 3 groceries in their Bucket",
+   "7 to search + 1 Solution",
+   "8 steps",
+   "Hardware search · 13 groceries in the pile",
+   "20 to search + 1 Solution",
+   "21 steps",
+   "Hardware search · 13 groceries in their Bucket",
+   "7 to search + 1 Solution",
+   "8 steps",
+   "+91%",
+   "affected: 11 → 21 steps",
+   "0%",
+   "no change: 8 → 8 steps",
+   "Diagram: four grids of Issues, with Hardware Issues in blue, Grocery Issues in orange and Other Issues in grey. A Hardware search with 3 groceries in the pile checks 10 Issues, 11 steps; with the groceries in their Bucket it checks 7, 8 steps. With 13 groceries in the pile it checks 20 Issues, 21 steps; with them in their Bucket it still checks 7, 8 steps. Affected: plus 91%. Bucketed: no change."
+  ]
+ },
+ {
+  "board": "Stability for Us",
+  "words": [
+   "Stability for Us",
+   "Hardware Issues",
+   "Grocery Issues",
+   "Other Issues",
+   "By creating a Bucket for Groceries, we lessen the rest of the system's impact on Groceries.",
+   "Grocery Solution · 2 hardware in the pile",
+   "10 to search + 1 Solution",
+   "11 steps",
+   "Grocery Solution · 2 hardware, groceries in their Bucket",
+   "3 to Bucket + 1 Solution",
+   "4 steps",
+   "Grocery Solution · 12 hardware in the pile",
+   "20 to search + 1 Solution",
+   "21 steps",
+   "Grocery Solution · 12 hardware, groceries in their Bucket",
+   "3 to Bucket + 1 Solution",
+   "4 steps",
+   "+91%",
+   "affected: 11 → 21 steps",
+   "0%",
+   "no change: 4 → 4 steps",
+   "Diagram: four grids of Issues, with Hardware Issues in blue, Grocery Issues in orange and Other Issues in grey. A Grocery Solution with 2 hardware in the pile searches 10 Issues, 11 steps; with groceries in their Bucket it takes 3 to Bucket plus 1 Solution, 4 steps. With 12 hardware in the pile it searches 20 Issues, 21 steps; with groceries in their Bucket it is still 4 steps. Affected: plus 91%. Bucketed: no change."
+  ]
+ },
+ {
+  "board": "Cumulus Summary",
+  "words": [
+   "Cumulus Summary",
+   "Issue",
+   "Something wrong.",
+   "→",
+   "Solution",
+   "Resolving one or more Issues.",
+   "→",
+   "Bucket",
+   "A Bucket allows us to group related Issues before solving them at once.",
+   "Less cost",
+   "- We can get more shit done with less time.",
+   "More stability",
+   "- Our shit doesn't affect others. Others' shit doesn't affect us.",
+   "Success",
+   "- We've shown the value out of the gate with basic organization.",
+   "This is how we extract a process out of the shit bucket, handling Issues when we can."
+  ]
+ },
+ {
+  "board": "But What if We Can't?",
+  "words": [
+   "But What if We Can't?",
+   "Reacting when things are wrong works...sometimes.",
+   "We start to cook, and find out we're out of butter.",
+   "We Bucket the butter - but the meal can't continue and we throw away food.",
+   "This isn't just a missing Grocery Issue, something we've handled before. It's also a wasted food and time Issue, something new.",
+   "What we have isn't enough to solve this Issue. This requires something more."
+  ]
+ },
+ {
+  "board": "The evolve through failure principle",
+  "words": [
+   "The evolve through failure principle",
+   "In Unifist Unum, we act on failure. When we fail to act, we evolve.",
+   "This is out of necessity. If we cannot solve Issues, they will pile up and increase cost.",
+   "We must separate, analyze, and experiment to solve failed Issues.",
+   "Change must come from within and that change has to be actionable, solving Issues we could not solve before."
+  ]
+ },
+ {
+  "board": "Lightning",
+  "words": [
+   "Lightning",
+   "Lightning is the app that initiates evolution through failure.",
+   "Determining what should be and how to make it so.",
+   "Expectation",
+   "- Goal an Issue violates. What do we expect to happen?",
+   "Acception",
+   "- Action to meet the Goal. Given what's wrong and what's right, how do we get there?"
+  ]
+ },
+ {
+  "board": "Galaxy Mosaic: Green",
+  "words": [
+   "The Galaxy Mosaic",
+   "Growth",
+   "Evolving from failure, we grow outward to the next layer.",
+   "Issues",
+   "- Use what's wrong",
+   "Goals",
+   "- to determine what's right",
+   "Actions",
+   "- to know what to do.",
+   "Our Goal isn't just to go shopping to save time. Our Goal is to cook with butter when needed. Our new Actions should lead to that outcome."
+  ]
+ },
+ {
+  "board": "Galaxy Mosaic: Orange",
+  "words": [
+   "The Galaxy Mosaic",
+   "Resume",
+   "With these new Actions, we now act on these Issues, resuming the normal shit bucket process.",
+   "Issues",
+   "- We start with what's been a problem",
+   "Actions",
+   "- Try our new Actions.",
+   "Goals",
+   "- To reach where we need to be.",
+   "When we do these new Actions, we expect different results. We should expect to throw away less food."
+  ]
+ },
+ {
+  "board": "Plan",
+  "words": [
+   "Plan",
+   "What to do about Issues we can't solve puling up.",
+   "Issue",
+   "-",
+   "Goal",
+   "- We need to figure what Goal isn't being met.",
+   "Action",
+   "- We need to figure what to do to meet that Goal.",
+   "We're using the very process we seeking to demonstrate. This is common in Unifist Unum. We want a few simple ideas that work and we're going to use them over and over, expanding on them as we go."
+  ]
+ },
+ {
+  "board": "Unsolved Issues",
+  "words": [
+   "Unsolved Issues",
+   "Unsolved Issues grow over time, and everything costs more.",
+   "14",
+   "Week 1",
+   "17",
+   "Week 2",
+   "20",
+   "Week 3",
+   "23",
+   "Week 4",
+   "26",
+   "Week 5",
+   "29",
+   "Week 6",
+   "Regular Issues",
+   "Unsolved Issues",
+   "Steps to search the pile, per Solution",
+   "Diagram: six weekly bars. Each bar is 10 regular Issues in grey with Unsolved Issues stacked on top in red, growing by 3 each week. Steps to search the pile per Solution: 14, 17, 20, 23, 26, 29."
+  ]
+ },
+ {
+  "board": "Sparks",
+  "words": [
+   "Sparks",
+   "Sparks are Lightning Issues Cumulus can't handle.",
+   "A Spark isn't a new Term. It's just an Issue in the Spark Bucket or any Issue in Lightning.",
+   "In Unifist Unum, apps build on top of each other.",
+   "So the Lightning app installs its own Spark Bucket.",
+   "Lightning Issues are how we first separate out the problematic Issues."
+  ]
+ },
+ {
+  "board": "The Spark Bucket",
+  "words": [
+   "The Spark Bucket",
+   "Unsolved Issues no longer muck with the regular processing of Issues.",
+   "We use Bucket from Cumulus to first solve the immediate problem of unsolvable Issue growth.",
+   "Spark Bucket added",
+   "14",
+   "Week 1",
+   "17",
+   "Week 2",
+   "20",
+   "Week 3",
+   "11",
+   "Week 4",
+   "11",
+   "Week 5",
+   "11",
+   "Week 6",
+   "9",
+   "12",
+   "15",
+   "18",
+   "Spark Bucket",
+   "Regular Issues",
+   "Unsolved Issues",
+   "Steps to search the pile, per Solution",
+   "Diagram: six weekly bars. Weeks 1 to 3 match the previous slide: 14, 17, 20 steps. Then the Spark Bucket is added: from week 4 each bar is only the 10 regular Issues, 11 steps, while the Unsolved Issues collect in the Spark Bucket beside them, growing 9, 12, 15, 18."
+  ]
+ },
+ {
+  "board": "Bolts",
+  "words": [
+   "Bolts",
+   "Bolts are Goals, created from these Lightning Issues.",
+   "What's common to these Lightning Issues? What rule are they breaking? What are we actually striving for?",
+   "Goals are Expectations, what the world should be.",
+   "Functioning as a project at first - what the world should become - and eventually as a standard - what the world should stay."
+  ]
+ },
+ {
+  "board": "Bolt Example",
+  "words": [
+   "Goal Example",
+   "Our Goal is to cook with butter when needed",
+   "Notice how this mirrors the Issue. We had an Issue with throwing away",
+   "We could see this as a recurring problem",
+   "There simply could be other recurring"
+  ]
+ },
+ {
+  "board": "Every Goal gets a Bucket",
+  "words": [
+   "Every Goal gets a Bucket",
+   "Building on Cumulus again, each Goal immediately gets a Bucket, further dividing and conquering.",
+   "With a Bucket for every Goal, we can now route all those problematic Issues to a Bucket, so they don't muck with anything else.",
+   "Not only does this drain the Lightning Issues, it allows Issues to be Bucketed directly.",
+   "18",
+   "17",
+   "16",
+   "15",
+   "14",
+   "13",
+   "12",
+   "11",
+   "10",
+   "9",
+   "8",
+   "7",
+   "6",
+   "5",
+   "4",
+   "3",
+   "2",
+   "Spark Bucket",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "Goal Bucket",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "Goal Bucket",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "Goal Bucket",
+   "7",
+   "8",
+   "7",
+   "8",
+   "5",
+   "6",
+   "89%",
+   "unbucketed Lightning Issues: 18 → 2",
+   "While we struggle to solve, we can still use the Bucket, reaping the benefits thereof.",
+   "Diagram: a Spark Bucket of 18 red Lightning Issues drains into three Goal Buckets, where the Lightning Issues turn yellow, filling them to 6, 6 and 4. New Issues then go straight into the Goal Buckets, bringing them to 8, 8 and 6. 2 Lightning Issues stay in the Spark Bucket. Unbucketed Lightning Issues: 18 to 2, 89% fewer."
+  ]
+ },
+ {
+  "board": "Goals are Proactive",
+  "words": [
+   "Goals are Proactive",
+   "With Issues alone, we can only be reactive.",
+   "Someone goes to cook and there's no butter. That's not a great time to find out. We didn't know before so it wasn't on the list.",
+   "With Goals, we can be proactive.",
+   "We have a list of staples checked before we go shopping, including butter. There is always butter available after shopping.",
+   "Add Goals to existing Buckets to turn oh shits into just regular shits."
+  ]
+ },
+ {
+  "board": "Strikes",
+  "words": [
+   "Strikes",
+   "Strikes are Tasks, attempts to solve Lightning Issues.",
+   "A Solution is the resolving of one or more Issues. A Task allows the extra time to try with Lightning Issues, the problematic Issues.",
+   "Tasks can come from a Lightning Issue (should), a Goal, an Action (forthcoming), or nothing at all.",
+   "The most important thing is to track that we're trying or planning.",
+   "Just as a Goal is like a project, a Task is like a ticket."
+  ]
+ },
+ {
+  "board": "Goal Tasks lead to Rods",
+  "words": [
+   "Goal Tasks lead to Rods",
+   "Tasks start as ways to learn and work on a Goal's Lightning Issues.",
+   "Once figured out, they get easier and easier because we know what's required.",
+   "Eventually we create an Action on the Goal, which contains those requirements.",
+   "A Goal's Action has a Task all ready to start, just needs someone to do it.",
+   "The Action preps a Task to solve a Lightning Issue."
+  ]
+ },
+ {
+  "board": "Action Efficiency",
+  "words": [
+   "Action Efficiency",
+   "Once we have an Action, Lightning Issues are solved like any Bucketed Issue.",
+   "Without an Action",
+   "Attempt",
+   "Learn",
+   "Refine",
+   "Act",
+   "9 steps",
+   "With an Action",
+   "Action",
+   "Act",
+   "2 steps",
+   "The Action checks the Goal and creates the Task.",
+   "78%",
+   "fewer steps: 9 → 2",
+   "Fewer steps, less cost.",
+   "Diagram: two timelines. Without an Action: Attempt, 3 steps; Learn, 2 steps; Refine, 3 steps; Act, 1 step; 9 steps in all. With an Action: Action, 1 step; Act, 1 step; 2 steps in all. 78% fewer steps."
+  ]
+ },
+ {
+  "board": "Goal Buckets Drain through Actions",
+  "words": [
+   "Goal Buckets Drain through Actions",
+   "Once a Goal gets an Action, its Bucket is solved as before.",
+   "Now some Buckets might be solved all at once, some might be solved one at a time. It's whatever's needed to handle this problem.",
+   "2",
+   "Spark Bucket",
+   "8",
+   "7",
+   "6",
+   "5",
+   "4",
+   "3",
+   "2",
+   "1",
+   "0",
+   "Goal Bucket",
+   "Goal Action",
+   "8",
+   "0",
+   "Goal Bucket",
+   "Goal Action",
+   "6",
+   "4",
+   "2",
+   "0",
+   "Goal Bucket",
+   "Goal Action",
+   "100%",
+   "Goal Buckets: 22 → 0",
+   "Nothing piles up.",
+   "Diagram: the Spark Bucket still holds 2 Lightning Issues. Three Goal Buckets each get an Action and drain: the first solves one Lightning Issue at a time from 8 to 0, the second solves all 8 at once, the third solves two at a time from 6 to 0. Goal Buckets: 22 to 0."
+  ]
+ },
+ {
+  "board": "Lightning Summary",
+  "words": [
+   "Lightning Summary",
+   "Issue",
+   "An Issue struggling to be solved.",
+   "→",
+   "Goal",
+   "An Expectation, with its own Bucket.",
+   "→",
+   "Task",
+   "An attempt to solve.",
+   "→",
+   "Action",
+   "Checks the Goal and creates the Task.",
+   "Grows",
+   "- Handles what Cumulus can't. Lightning Issues become Goals, and Goals drain through Actions.",
+   "More efficient",
+   "- Goals on existing Buckets turn the reactive proactive.",
+   "Lightning turns failure into growth: handling what Cumulus couldn't by creating new actions. But what if we could do better?"
+  ]
+ }
+]
