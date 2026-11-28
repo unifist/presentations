@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here, following [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [0.2.0] - 2026-11-27
 
 ### Changed
 
@@ -17,6 +17,8 @@ All notable changes to this project are documented here, following [Keep a Chang
 
 ### Added
 
+- CI: Jenkins runs `make build`, `test`, `lint` and `setup`, and tags the version on `main`.
+- `make setup` builds every deck from a clean install.
 - The presentation format, revised from unum's to cover any deck, in `docs/presentation-format.md`.
 - A Slidev theme that does it: 16:9 layout, text roles that alternate white and grey from plain Markdown, fades, colors by meaning,
   and `<At>` to place a Block by coordinates from the center.
