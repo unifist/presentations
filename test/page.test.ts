@@ -6,7 +6,7 @@ test('page', () => {
   const slide = { title: 'Title', blocks: ['A line'] }
   const draw = ($page: number) => mount(Page, { props: { slide }, global: { mocks: { $page } } })
 
-  expect(draw(1).classes()).toEqual(['slidev-layout', 'cover'])
+  expect(draw(1).classes()).toEqual(['slidev-layout', 'cover', 'long'])
 
   const second = draw(2)
 

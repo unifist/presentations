@@ -1,0 +1,515 @@
+[
+ {
+  "slide": "Cover",
+  "words": [
+   "A talk on societal infrastructure",
+   "The Gift of The Machine",
+   "Almost everything you have was built before you arrived, and handed over at no charge, by a system doing more for you than anyone in history.",
+   "It asks only one thing in return: that you give back a portion of what you were given for free.",
+   "Twelve bones · Four measures · One inheritance"
+  ],
+  "notes": "Open cold. Read the title, then the one line under it. Do not explain the argument yet — the next slide does that."
+ },
+ {
+  "slide": "What the Machine Means",
+  "words": [
+   "Definition",
+   "What \"The Machine\" Means",
+   "Societal infrastructure: everything we have made that stuck around. More than hardware.",
+   "Tools",
+   "From a sharpened stone to a data center.",
+   "Ideas",
+   "From the germ theory of disease to due process.",
+   "Standards",
+   "From a shared word to a shipping container's corner fitting.",
+   "The defining property is persistence. Once something works, it does not need to be reinvented. It keeps paying out to everyone downstream of it, indefinitely."
+  ],
+  "notes": "Define the term before using it thirty more times. Stress persistence: once a thing is created or even just thought up, it sticks around and keeps paying out."
+ },
+ {
+  "slide": "The Premise",
+  "words": [
+   "Premise",
+   "Your capability is mostly not yours.",
+   "It arrives with you, at birth, as a working inheritance: tools, standards, institutions and habits that were assembled over two and a half million years and handed over at no charge.",
+   "The system that assembled it is larger than any person's understanding of it. That is not mysticism. It is a measurable fact about coordination at scale.",
+   "The Machine gives freely. It asks you do the same, just less so."
+  ],
+  "notes": "This is the whole argument in four sentences. Say it plainly, then say you will spend the next forty minutes testing it against evidence rather than repeating it."
+ },
+ {
+  "slide": "The Four Measures",
+  "words": [
+   "Method",
+   "The Four Measures",
+   "Not GDP. Four things a person actually notices about their own life.",
+   "Measure 01",
+   "Safety",
+   "How much of your life is yours, not force's.",
+   "Measure 02",
+   "Food",
+   "Calories available to you, reliably.",
+   "Measure 03",
+   "Work",
+   "Hours in your day that are yours, not the day's food's.",
+   "Measure 04",
+   "Age",
+   "How long you last, and whether your children reach adulthood."
+  ],
+  "notes": "Set up the instrument. Every bone slide that follows reports against these four. Tell them to watch which measure each technology actually moved — it is rarely all four."
+ },
+ {
+  "slide": "I. The Bones",
+  "words": [
+   "The Bones of The Machine",
+   "A bone is a standard the world settled on and never had to reinvent — the same output, again, by someone who did not invent it.",
+   "Twelve bones follow. Watch which measure each one moves — and notice when a bone moves something the four do not capture."
+  ],
+  "notes": "The structural move of the talk: a bone is a settled standard, not a metaphor. There are only a handful of these load-bearing pieces, and everything built since is tied to them."
+ },
+ {
+  "slide": "Before Any Technology",
+  "words": [
+   "Interlude · before any technology",
+   "Before Any Technology",
+   "Safety",
+   "None",
+   "Nothing between a body and anything stronger than it. Distance, walls, and recourse are all still to be invented.",
+   "Food",
+   "Raw",
+   "Whatever a hand can pick and a tooth can break. No cutting, no cooking, no carrying, no storing.",
+   "Work",
+   "~14",
+   "Hours a day of manual labor toward the day's food — essentially every waking hour. There is no surplus, so there is nothing to spend on anything else.",
+   "Age",
+   "~13",
+   "Years, life expectancy at birth — a proxy from wild chimpanzee mortality, since no fossil-derived figure exists. Only 37% survive to 15; 3% reach 45.",
+   "Hill, Boesch, Goodall et al., \"Mortality rates among wild chimpanzees,\"",
+   "Journal of Human Evolution",
+   "40 (2001) — used here as a proxy for life expectancy before the fossil record begins."
+  ],
+  "notes": "Read the instrument at zero, before the first bone. Be blunt that there is no data here — that is the point. Everything on the next twelve slides is added to this."
+ },
+ {
+  "slide": "Stone Tools",
+  "words": [
+   "Bone 01",
+   "c. 2,600,000 BP",
+   "Stone Tools",
+   "What was standardized: a cutting edge, struck to a repeatable pattern — an identical method, carried between people rather than rediscovered by each one.",
+   "This is the first inheritance. Everything after it is compound interest.",
+   "Food",
+   "Meat and bone marrow enter the diet — the densest energy on the landscape, and unreachable with hands and teeth alone.",
+   "Work",
+   "A butchering job that took a day of hand and tooth takes an hour with an edge. The saved labor is the first surplus anyone ever had.",
+   "Semaw et al.,",
+   "Nature",
+   "(1997) — Oldowan assemblages, Gona, Ethiopia."
+  ],
+  "notes": "2.6 million years ago at Gona in Ethiopia. The point is not sharpness — it is pattern. These are made the same way twice, which means the method was carried, not rediscovered."
+ },
+ {
+  "slide": "Fire",
+  "words": [
+   "Bone 02",
+   "c. 1,000,000 – 400,000 BP",
+   "Fire",
+   "What was standardized: heat on demand. Cooking moves part of digestion outside the body, so the same food yields more energy for less internal work.",
+   "A technology that changed our anatomy: smaller gut, larger brain, and a day that no longer ends at dusk.",
+   "Food",
+   "Cooked starch and meat release substantially more usable energy than raw. Toxins and parasites are cooked out.",
+   "Age",
+   "Cold nights and cold latitudes become survivable. Habitable range expands.",
+   "Wrangham,",
+   "Catching Fire",
+   "(2009); hearth evidence at Wonderwerk Cave and Gesher Benot Ya'aqov. Dating remains debated."
+  ],
+  "notes": "Fire is digestion moved outside the body. Wrangham's argument: cooking raises the usable energy in the same food, which is why our guts are small and our brains are expensive."
+ },
+ {
+  "slide": "Fine Tools",
+  "words": [
+   "Bone 03",
+   "c. 75,000 BP",
+   "Fine Tools",
+   "What was standardized: precision. Pressure flaking shapes an edge by pushing rather than striking — a tool used to make tools, and points thin enough to fly.",
+   "The first second-order technology. From here on, improvements compound on improvements.",
+   "Safety",
+   "A projectile puts distance between a person and the animal. Distance is the cheapest form of protection ever invented.",
+   "Age",
+   "Fine blades and eyed needles make fitted clothing possible — insulation you carry, instead of shelter you must find.",
+   "Mourre, Villa & Henshilwood,",
+   "Science",
+   "(2010) — pressure flaking at Blombos Cave, South Africa."
+  ],
+  "notes": "This is the bone the audience usually misses. Pressure flaking is a tool for making tools — a second-order technology. Fine points fly; a thrown weapon means you no longer have to be within reach of what you are hunting."
+ },
+ {
+  "slide": "Language",
+  "words": [
+   "Bone 04",
+   "No reliable date",
+   "Language",
+   "What was standardized: a sound that means the same thing to two different people. The first agreement — and the first one that had to be maintained.",
+   "This is the bone that makes cumulation faster and less lossy — not the bone that invented it.",
+   "The ratchet",
+   "Knowledge could already outlast a single teacher — imitation carried the first three bones.",
+   "All four measures",
+   "Language does not move a measure directly. It multiplies whatever the next tool does, forever.",
+   "Tomasello,",
+   "The Cultural Origins of Human Cognition",
+   "(1999) — the cultural ratchet effect."
+  ],
+  "notes": "No date, deliberately — nobody can give one honestly. Careful here: the first three bones already show cumulative culture without language, carried by imitation and demonstration. Language's contribution is speed and fidelity, not the mechanism itself — don't overclaim it as the origin of cumulation."
+ },
+ {
+  "slide": "The Baseline",
+  "words": [
+   "Interlude · before agriculture",
+   "The Baseline",
+   "Safety",
+   "~40",
+   "People in your world. Little evidence of formal slavery; also no recourse.",
+   "Food",
+   "0",
+   "Days of store. Varied and adequate when it came, absent when it did not.",
+   "Work",
+   "~6",
+   "Hours a day of manual labor to eat — roughly 40–45 hours a week. Processing, repair and camp labour sit on top of it. The figure is contested.",
+   "Age",
+   "~30",
+   "Years at birth. Roughly half of children died before reaching fifteen.",
+   "Gurven & Kaplan,",
+   "Population and Development Review",
+   "(2007); Lee,",
+   "The !Kung San",
+   "(1979); Our World in Data, \"Mortality in the past.\" The life and work figures are estimates from small modern forager samples, not measurements of the deep past."
+  ],
+  "notes": "Pause and read the instrument. This is roughly where a human being stood after four bones and before agriculture. Be explicit that the first two figures are estimates, not measurements."
+ },
+ {
+  "slide": "Agriculture",
+  "words": [
+   "Bone 05",
+   "c. 10,000 BCE",
+   "Agriculture",
+   "What was standardized: the field. The same crop, the same season, a predictable yield in a fixed place — and therefore a surplus that can be stored, counted and owed.",
+   "What it gained: enormously more life. More than 60x population growth — and it took hundreds of tools and ideas together to get there, not one.",
+   "Food",
+   "Calories per acre rise sharply. World population goes from roughly 4 million to roughly 250 million by the year 1.",
+   "The cost",
+   "Skeletons from early farming populations are shorter, with more dental disease and more signs of infection. Manual labor per person rises.",
+   "The tax",
+   "Agriculture is the first bone whose surplus can be owned by a few instead of shared by all. The same surplus that is a gift when shared becomes a tax the moment those who control the machine hoard it instead of sharing it.",
+   "Mummert et al.,",
+   "Economics & Human Biology",
+   "(2011); HYDE 3.2 population estimates."
+  ],
+  "notes": "Be honest here. Agriculture raised calories per acre and let population grow by orders of magnitude — that is the gain, and it took hundreds of tools and ideas together, not one. It also made the average individual shorter, sicker and harder-worked. Land the warning line clearly: agriculture is the pivot point — the first surplus large and stable enough to be owned by a few instead of shared by all. Keep this slide to the gift/tax vocabulary — save Great Men for later."
+ },
+ {
+  "slide": "Writing",
+  "words": [
+   "Bone 06",
+   "c. 3400 BCE",
+   "Writing",
+   "What was standardized: memory outside the skull. The earliest tablets from Uruk are not stories — they are counts of grain and livestock, in a notation any trained clerk could read.",
+   "A promise that survives the person who made it — the beginning of law, credit and the institution. It compounds and improves on Language.",
+   "Safety",
+   "A rule written down can be appealed to. Recourse becomes possible against someone stronger than you.",
+   "Coordination",
+   "Groups can now exceed the size a single person can hold in mind. The body starts growing past the limits of any eye on it.",
+   "Nissen, Damerow & Englund,",
+   "Archaic Bookkeeping",
+   "(1993) — the Uruk administrative tablets."
+  ],
+  "notes": "Uruk, around 3400 BCE, and the first tablets are inventories — not poetry. Writing is memory that outlives the person holding it, which is what makes a promise enforceable."
+ },
+ {
+  "slide": "Metallurgy",
+  "words": [
+   "Bone 07",
+   "c. 3000 BCE bronze · c. 1200 BCE iron",
+   "Metallurgy",
+   "What was standardized: the mould. A material poured to a shape rather than chipped toward one, so the hundredth copy matches the first.",
+   "Iron matters because iron is cheap. A working edge stops being a possession and becomes an assumption.",
+   "Food",
+   "The heavy iron mouldboard plough opens the wet, heavy soils of northern Europe, which a wooden ard cannot cut.",
+   "Work",
+   "One iron edge does the labor of many stone ones, and is resharpened rather than remade. Fewer hours in the field per meal.",
+   "Andersen, Jensen & Skovsgaard,",
+   "Journal of Economic Growth",
+   "(2016) — the heavy plough and European development."
+  ],
+  "notes": "Casting is the shift from chipping toward a shape to pouring into one. Iron is the important part because iron is cheap: an edge stops being a luxury."
+ },
+ {
+  "slide": "Printing",
+  "words": [
+   "Bone 08",
+   "1450 · Mainz",
+   "Printing",
+   "What was standardized: the identical copy. Movable type: the letter is the part, the page is the assembly, and both are reusable.",
+   "The ratchet from writing and language, now mechanical. The cost of the non living carrier declines.",
+   "Access",
+   "European book production per person rises roughly a hundredfold between 1450 and 1800. Manuscript prices collapse.",
+   "Correction",
+   "Identical copies make disagreement checkable. Two people can now argue about the same page.",
+   "Buringh & van Zanden,",
+   "Journal of Economic History",
+   "(2009) — manuscripts and printed books, sixth to eighteenth centuries."
+  ],
+  "notes": "Movable type is interchangeable parts three and a half centuries early — the letter is the part, the page is the assembly. Buringh and van Zanden's series is the number to quote."
+ },
+ {
+  "slide": "Eight Bones In",
+  "words": [
+   "Interlude · c. 1800, after eight bones",
+   "Eight Bones In",
+   "Safety",
+   "~75%",
+   "Of the world living in extreme poverty. Essentially unchanged.",
+   "Food",
+   "—",
+   "No reliable global figure this early. Western European estimates run roughly 2,000–2,300 calories a day.",
+   "Work",
+   "~12–16",
+   "Hours a day, six days a week, in early factory work. Worse than before. The machine, for a while, took more than it gave back.",
+   "Age",
+   "~30",
+   "Years at birth. Flat — four more bones, and this measure has not moved.",
+   "Riley (2005) and Clio Infra, via Our World in Data (life expectancy); Blanchard (1978) and Woytinsky (1935), via Robbins (2018), \"Artificial Intelligence and Labour\" (work hours); Floud, Fogel, Harris & Hong,",
+   "The Changing Body",
+   "(2011) (Western European calories); Moatsos (2021) and World Bank, via Our World in Data (extreme poverty). This is the point where standards start being ownable — worth watching as the next bone lands."
+  ],
+  "notes": "A deliberately uncomfortable checkpoint. Age is flat. Work got worse, not better — say this plainly, it surprises people. This sets up the ownership warning on the next slide."
+ },
+ {
+  "slide": "Interchangeable Parts",
+  "words": [
+   "Bone 09",
+   "Nineteenth century",
+   "Interchangeable Parts",
+   "What was standardized: the part, not the object. Components held to a tolerance rather than fitted to one another by hand.",
+   "The consequence people underrate is repair. A thing that breaks can be fixed by someone who never built it and never met whoever did.",
+   "Work",
+   "Skill moves out of the hands of the craftsman and into the specification. Fewer hours of hand labor buy the same output.",
+   "The cost",
+   "People can now own a standard — and owning it means controlling what The Machine does with it. That control can stop even someone who knows how to make it from making it.",
+   "THE TAX",
+   "This consolidates control in those who already have it. Surplus ownership now compounds on surplus ownership.",
+   "Hounshell,",
+   "From the American System to Mass Production, 1800–1932",
+   "(1984)."
+  ],
+  "notes": "The shift from making objects to making parts. The consequence people underrate: repair by someone who never built it. You do not need the person who built it, or even their skill. Land the ownership warning: standardization can be captured by those who control the machine, same pattern as Agriculture."
+ },
+ {
+  "slide": "Antibiotics",
+  "words": [
+   "Bone 10",
+   "1928 discovery · 1942 production",
+   "Antibiotics",
+   "What was standardized: the dose. An infection that used to be a coin flip becomes a course of treatment, dispensed identically.",
+   "Nobody who takes them has to understand them. That is the whole point of infrastructure.",
+   "U.S. infectious disease death rate",
+   "797",
+   "→",
+   "59",
+   "Deaths per 100,000 people, 1900 compared with 1996. Clean water and sanitation did most of the early work; the steepest fall, 1938–1952, is the antibiotic era.",
+   "Armstrong, Conn & Pinner,",
+   "JAMA",
+   "281(1) (1999) — trends in infectious disease mortality in the United States."
+  ],
+  "notes": "The single biggest number in the deck. Let the figure sit before you explain it. Then note that the person who benefits does not need to understand any of the chemistry."
+ },
+ {
+  "slide": "Shipping Containers",
+  "words": [
+   "Bone 11",
+   "1956 · the Ideal-X",
+   "Shipping Containers",
+   "What was standardized: the box around the cargo. Agreed dimensions and a corner fitting that every crane, chassis and railcar on earth is built to grip.",
+   "The purest case in this talk: nothing was invented except an agreement, and the cost of moving anything anywhere fell through the floor.",
+   "Cost to load one ton of cargo",
+   "$5.83",
+   "→",
+   "$0.16",
+   "Break-bulk loading compared with containerized, on the Ideal-X in 1956.",
+   "Levinson,",
+   "The Box",
+   "(2006)."
+  ],
+  "notes": "The cleanest example in the whole talk, and the least glamorous object. The innovation is not the ship or the crane — it is the agreed dimensions of a steel box, and the corner fitting every crane on earth can grip."
+ },
+ {
+  "slide": "TCP/IP",
+  "words": [
+   "Bone 12",
+   "1 January 1983",
+   "TCP/IP",
+   "What was standardized: the envelope. One protocol that any network can carry, published openly, owned by nobody, and spoken now by roughly every device you have touched today.",
+   "The same shape as the container: an agreement, not a machine. This is what makes the Internet: one standard, adopted everywhere, that lets any two devices find each other.",
+   "Access",
+   "Every bone on the previous eleven slides is now searchable from a phone, by someone who paid nothing to learn it.",
+   "Coordination",
+   "People on opposite sides of the planet now maintain shared systems in real time. The body gets a nervous system.",
+   "RFC 791 and RFC 793 (1981); ARPANET transition to TCP/IP, 1 January 1983."
+  ],
+  "notes": "Flag day, 1 January 1983. The protocol is owned by nobody and spoken by everything. Point out that this is the same shape as the container: an agreement, not a machine."
+ },
+ {
+  "slide": "The Four Measures Today",
+  "words": [
+   "Interlude · after twelve bones",
+   "The Four Measures Today",
+   "Safety",
+   "9%",
+   "Living in extreme poverty, against roughly three quarters of the world in 1820. Slavery is illegal everywhere and still practised somewhere.",
+   "Food",
+   "2,960",
+   "Calories available per person per day, worldwide, against about 2,200 in 1961.",
+   "Work",
+   "~1",
+   "Hours a day of manual labor for the average person, worldwide — roughly 5–10 hours a week, a derived estimate. About half of all workers still do manual jobs; the other half do none.",
+   "Age",
+   "73.2",
+   "Years, global average at birth. Around 4% of children die before age five, against roughly half historically.",
+   "UN World Population Prospects (2024); FAO Food Balance Sheets; World Bank and Moatsos, via Our World in Data. The work figure is derived: ILO hours per worker (~2,000/yr), employment-to-population (~57%) and the share of workers in agriculture and industry (~49%), 2022."
+  ],
+  "notes": "Read the instrument again. Compare each figure to the baseline slide. None of these numbers were produced by anyone in this room, and all of them are being used by everyone in it."
+ },
+ {
+  "slide": "Twelve Bones, One Body",
+  "words": [
+   "The twelve",
+   "Twelve Bones, One Body",
+   "Every one of these is an agreement about a repeatable unit. Not one of them has been retired. All twelve are still holding weight underneath your day.",
+   "01",
+   "Stone Tools",
+   "02",
+   "Fire",
+   "03",
+   "Fine Tools",
+   "04",
+   "Language",
+   "05",
+   "Agriculture",
+   "06",
+   "Writing",
+   "07",
+   "Metallurgy",
+   "08",
+   "Printing",
+   "09",
+   "Interchangeable Parts",
+   "10",
+   "Antibiotics",
+   "11",
+   "Shipping Containers",
+   "12",
+   "TCP/IP"
+  ],
+  "notes": "The recap. Say it as one sentence: each of these is an agreement about a repeatable unit, and each one is still load-bearing. Nothing here was retired."
+ },
+ {
+  "slide": "Maintain and Improve",
+  "words": [
+   "The cost",
+   "Maintain and Improve",
+   "Not a request from anyone — a default. Left alone, a standard decays. Kept up, it does not. Almost nobody adds a bone; nearly everything worth doing sits in these three ordinary columns.",
+   "Maintain",
+   "Keep the standard working: the documentation accurate, the part in stock, the record true, the rule enforced evenly.",
+   "Improve",
+   "Make one repeatable thing slightly more repeatable, and hand it on in a form someone else can use without asking you.",
+   "Coordinate",
+   "Agree with other people on how you will all behave, so the work compounds instead of colliding."
+  ],
+  "notes": "This is not a condition anyone imposes — nobody is owed gratitude or upkeep. It is mechanical: unmaintained standards decay, full stop. Most of what you can contribute is upkeep and small additions to the standard everyone else runs on."
+ },
+ {
+  "slide": "Your Inheritance",
+  "words": [
+   "The gift",
+   "You were born holding all twelve bones, and you paid nothing for any of them.",
+   "Sixty years of life expectancy that no ancestor of yours could count on.",
+   "Food, water, heat, and medicine arriving on schedule, every day, without your involvement.",
+   "The entire written record, searchable, for the price of asking.",
+   "You did not earn any of this. That is what makes it a gift rather than a wage.",
+   "You were given more than enough. Surplus is everywhere. All that is asked: give back some of what you were given for free. That is why all of this is produced — for The Machine, not for you."
+  ],
+  "notes": "This is the emotional center of the talk. Deliver it slowly. You were born holding all twelve bones. You paid nothing. Nobody asked whether you had earned it."
+ },
+ {
+  "slide": "Sources",
+  "words": [
+   "Reference",
+   "Sources",
+   "Before Any Technology",
+   "— Hill, Boesch, Goodall et al., \"Mortality rates among wild chimpanzees,\"",
+   "Journal of Human Evolution",
+   "40 (2001).",
+   "Stone Tools",
+   "— Semaw et al., \"2.5-million-year-old stone tools from Gona, Ethiopia,\"",
+   "Nature",
+   "385 (1997).",
+   "Fire",
+   "— Wrangham,",
+   "Catching Fire: How Cooking Made Us Human",
+   "(2009); hearth evidence at Wonderwerk Cave and Gesher Benot Ya'aqov.",
+   "Fine Tools",
+   "— Mourre, Villa & Henshilwood, \"Early use of pressure flaking,\"",
+   "Science",
+   "330 (2010).",
+   "Language",
+   "— Tomasello,",
+   "The Cultural Origins of Human Cognition",
+   "(1999) — the cultural ratchet effect.",
+   "The Baseline",
+   "— Gurven & Kaplan, \"Longevity among hunter-gatherers,\"",
+   "Population and Development Review",
+   "33 (2007); Lee,",
+   "The !Kung San",
+   "(1979).",
+   "Agriculture",
+   "— Mummert et al., \"Stature and robusticity during the agricultural transition,\"",
+   "Economics & Human Biology",
+   "9 (2011); HYDE 3.2 population estimates.",
+   "Writing",
+   "— Nissen, Damerow & Englund,",
+   "Archaic Bookkeeping",
+   "(1993) — the Uruk administrative tablets.",
+   "Metallurgy",
+   "— Andersen, Jensen & Skovsgaard, \"The heavy plough and the agricultural revolution,\"",
+   "Journal of Economic Growth",
+   "21 (2016).",
+   "Printing",
+   "— Buringh & van Zanden, \"Charting the rise of the West,\"",
+   "Journal of Economic History",
+   "69 (2009).",
+   "Eight Bones In",
+   "— Riley (2005) and Clio Infra; Blanchard (1978) and Woytinsky (1935) via Robbins (2018); Floud, Fogel, Harris & Hong,",
+   "The Changing Body",
+   "(2011) — via Our World in Data.",
+   "Interchangeable Parts",
+   "— Hounshell,",
+   "From the American System to Mass Production, 1800–1932",
+   "(1984).",
+   "Antibiotics",
+   "— Armstrong, Conn & Pinner, \"Trends in infectious disease mortality,\"",
+   "JAMA",
+   "281 (1999).",
+   "Shipping Containers",
+   "— Levinson,",
+   "The Box",
+   "(2006).",
+   "TCP/IP",
+   "— RFC 791 and RFC 793 (1981); ARPANET transition to TCP/IP, 1 January 1983.",
+   "The Four Measures Today",
+   "— UN World Population Prospects (2024); FAO Food Balance Sheets; World Bank poverty estimates and Moatsos (2021), via Our World in Data.",
+   "The Four Measures Today · Work",
+   "— ILO modelled estimates (2022): hours per worker, employment-to-population ratio, employment by sector."
+  ],
+  "notes": "Leave this up during questions. Every figure in this Act is traceable to something on this slide; the estimates are labelled as estimates on their own slides."
+ }
+]

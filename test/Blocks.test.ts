@@ -19,7 +19,7 @@ test('Blocks', () => {
         { piece: 'bullets', class: 'outcomes', points: [['Term', 'meaning'], ['Empty', '']] },
         { piece: 'turn', turn: { name: 'Growth', color: 'green', before: 'Before', points: [['A', 'b']], after: 'After' } },
         { piece: 'turn', turn: { name: 'Resume', color: 'orange', points: [] } },
-        { piece: 'columns', children: [{ piece: 'column', class: 'col-left', children: [{ piece: 'line', text: 'Left' }] }] },
+        { piece: 'columns', children: [{ piece: 'column', children: [{ piece: 'line', text: 'Left' }] }] },
         { piece: 'shelf', children: [] },
         { piece: 'Show', class: 'caption', props: { at: 1 }, text: 'Shown' },
         { piece: 'Result', props: { number: '1%' }, text: 'counted' },
@@ -42,7 +42,7 @@ test('Blocks', () => {
     ['Growth', 'green'], ['Resume', 'orange']
   ])
   expect([blocks.findAll('.stage-before').length, blocks.findAll('.stage-after').length]).toEqual([1, 1])
-  expect(blocks.find('.columns .col-left p').exists()).toBe(true)
+  expect(blocks.find('.columns .column p').exists()).toBe(true)
   expect(blocks.find('.shelf').exists()).toBe(true)
   expect(blocks.find('.caption').text()).toBe('Shown')
   expect(blocks.find('.result').text()).toContain('counted')

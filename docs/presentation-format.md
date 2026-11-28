@@ -6,7 +6,8 @@ A Presentation has Slides. Slides have Blocks. One template draws every Presenta
 
 ## Files
 
-A deck is one file, `decks/<name>/deck.json`: its title and its Slides, each a title and its Blocks.
+A deck is one file, `decks/<name>/deck.json`: its title and its Slides, each a title and its Blocks. A Slide can also have a
+`label`, shown above its title in place of the deck's, and speaker `notes`.
 
 ```json
 {
@@ -42,7 +43,9 @@ rest are Statements. To name a line's role, wrap it: `{ "statement": "..." }`, w
 | `intro`, `name` | A Slide that introduces something by name |
 | `bullets` | `[["Term", "what it means"]]` |
 
-A Slide with `"close": true` sets many lines closer.
+A Slide with `"close": true` sets many lines closer. A title too long for one line, or a cover with lines under its title,
+pushes the rest down. A Slide holding columns of facts is set denser, its lines at the Aside size. Words between `*asterisks*`
+in a source are emphasized.
 
 ## Pictures
 
@@ -55,6 +58,12 @@ A Slide with `"close": true` sets many lines closer.
 | `search` | Panels of `find` (`grocery` or `hardware`), `heading`, `pile`, `bucket`, `sorting`, `work`, `total`, `says` |
 | `weeks` | `each`, `unsolved` per week, `note`, `says`, and a `spark` Bucket with `name`, `added`, `holds` |
 | `buckets` | A `spark` Bucket and `says`, then Buckets that fill (`into`, `route`, `add`) or empty (`drain`) |
+| `figures` | Columns of `[heading, figure, text, color]`, the heading and color optional |
+| `facts` | `[[heading, text, color]]`, one under another |
+| `change` | `[heading, before, after, text]` |
+| `numbered` | `[[number, name]]` in a grid |
+| `source` | Where the Slide's facts come from, at its foot |
+| `sources` | `[[name, citation]]`, every source |
 | `legend` | `[[color, name]]` |
 | `result` | `number`, `line`, `takeaway`, `color`. Two on a Slide are compared side by side |
 | `alt` | What the picture shows, for a screen reader |
@@ -66,7 +75,7 @@ A `pile` is a letter an Issue: `g` grocery, `h` hardware, `o` other. `says` are 
 | Block | What it does |
 |---|---|
 | `{ "beat": block }` | Shows a line on the next click |
-| `{ "columns": [[...], [...]] }` | Two columns of Blocks |
+| `{ "columns": [[...], [...]] }` | Columns of Blocks, as many as are given |
 | `{ "placed": [x, y], ... }` | Centers a Block on a point |
 
 For `placed`, the origin is the center of the Slide, height runs from -1 at the bottom to 1 at the top, and width is in the

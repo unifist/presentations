@@ -10,11 +10,17 @@ import At from './At.vue'
 import Bucket from './Bucket.vue'
 import Buckets from './Buckets.vue'
 import Chain from './Chain.vue'
+import Change from './Change.vue'
+import Facts from './Facts.vue'
+import Figures from './Figures.vue'
 import Legend from './Legend.vue'
+import Numbered from './Numbered.vue'
 import Panel from './Panel.vue'
 import Pile from './Pile.vue'
 import Result from './Result.vue'
 import Show from './Show.vue'
+import Source from './Source.vue'
+import Sources from './Sources.vue'
 import Spine from './Spine.vue'
 import Timeline from './Timeline.vue'
 import Weeks from './Weeks.vue'
@@ -22,7 +28,8 @@ import Weeks from './Weeks.vue'
 defineProps<{ items: Item[] }>()
 
 const pieces: Record<string, Component> = {
-  Alt, At, Bucket, Buckets, Chain, Legend, Panel, Pile, Result, Show, Spine, Timeline, Weeks
+  Alt, At, Bucket, Buckets, Chain, Change, Facts, Figures, Legend, Numbered, Panel, Pile, Result, Show, Source, Sources, Spine,
+  Timeline, Weeks
 }
 </script>
 
