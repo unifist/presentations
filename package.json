@@ -6,9 +6,9 @@
   "license": "MIT",
   "scripts": {
     "test": "vitest run --coverage",
-    "lint": "vue-tsc --noEmit && eslint theme decks test",
-    "dist": "for deck in decks/*/; do slidev build \"${deck}slides.md\" --out \"$PWD/dist/$(basename \"$deck\")\" || exit 1; done",
-    "serve": "slidev --remote --port 3030"
+    "lint": "vue-tsc --noEmit && eslint template test",
+    "dist": "node template/cli.ts dist",
+    "serve": "node template/cli.ts serve"
   },
   "dependencies": {
     "@slidev/cli": "53.1.0",

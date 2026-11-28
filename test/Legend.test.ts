@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Legend from '../theme/components/Legend.vue'
+import Legend from '../template/components/Legend.vue'
 
 test('Legend', () => {
   const legend = mount(Legend, { props: { items: [['blue', 'Hardware'], ['muted', 'Other']], at: 0.4 } })

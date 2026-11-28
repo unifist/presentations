@@ -6,10 +6,11 @@ export default defineConfig({
   test: {
     environment: 'happy-dom',
     include: ['test/**/*.test.ts'],
+    alias: { vue: 'vue/dist/vue.esm-bundler.js' },
     coverage: {
       provider: 'v8',
       all: true,
-      include: ['theme/**/*.{ts,vue}', 'decks/*/{lib,components}/*.{ts,vue}'],
+      include: ['template/**/*.{ts,vue}'],
       reporter: ['text'],
       thresholds: { lines: 100, functions: 100, branches: 100, statements: 100 }
     }

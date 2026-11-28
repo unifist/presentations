@@ -1,6 +1,6 @@
 <!-- Rows of steps drawn as long as they take. A part is [text, width, color, at, duration, padding]. -->
 <script setup lang="ts">
-import { fade, motion } from '../../../theme/lib/motion'
+import { fade, motion } from '../lib/motion'
 
 export interface Row {
   title: string

@@ -1,6 +1,6 @@
 import { expect, test, vi } from 'vitest'
 import { ref } from 'vue'
-import setup from '../theme/setup/shortcuts'
+import setup from '../template/setup/shortcuts'
 
 const nav = vi.hoisted(() => ({ next: null as unknown, prev: null as unknown }))
 

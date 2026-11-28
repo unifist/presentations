@@ -9,6 +9,6 @@ COPY package.json package-lock.json ./
 RUN npm ci
 
 COPY tsconfig.json eslint.config.js vitest.config.ts ./
-COPY theme theme
+COPY template template
 COPY decks decks
 COPY test test

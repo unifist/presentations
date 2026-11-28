@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { position } from '../theme/lib/position'
+import { position } from '../template/lib/position'
 
 test('position', () => {
   // The center is the origin and y goes up

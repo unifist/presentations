@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Spine from '../decks/logical-flow/components/Spine.vue'
+import Spine from '../template/components/Spine.vue'
 
 test('Spine', () => {
   const whole = mount(Spine, { props: { arrows: 'mosaic', alt: 'The spine' } })

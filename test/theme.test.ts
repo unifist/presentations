@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
-import theme from '../theme/package.json'
-import config from '../theme/vite.config'
+import theme from '../template/package.json'
+import config from '../template/vite.config'
 
 test('theme', () => {
   // Every deck that uses the theme is 16:9 on a 1280x720 canvas

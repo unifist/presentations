@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Timeline from '../decks/logical-flow/components/Timeline.vue'
+import Timeline from '../template/components/Timeline.vue'
 
 const style = (element: Element) => (element as HTMLElement).style
 

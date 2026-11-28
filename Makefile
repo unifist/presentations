@@ -4,7 +4,7 @@ VERSION?=$(shell cat VERSION)
 DECK?=sample
 PORT?=3030
 TTY=$(shell if tty -s; then echo "-it"; fi)
-VOLUMES=-v ${PWD}/theme:/opt/service/theme \
+VOLUMES=-v ${PWD}/template:/opt/service/template \
 		-v ${PWD}/decks:/opt/service/decks \
 		-v ${PWD}/test:/opt/service/test \
 		-v ${PWD}/dist:/opt/service/dist \
@@ -35,7 +35,7 @@ dist: ## Builds every deck into dist/
 
 serve: ## Serves a deck on PORT (DECK=sample, PORT=3030)
 	-@docker rm -f $(IMAGE) >/dev/null 2>&1
-	docker run --rm --init --name $(IMAGE) $(TTY) $(VOLUMES) -p 127.0.0.1:$(PORT):3030 $(ACCOUNT)/$(IMAGE):$(VERSION) npm run serve -- decks/$(DECK)/slides.md
+	docker run --rm --init --name $(IMAGE) $(TTY) $(VOLUMES) -p 127.0.0.1:$(PORT):3030 $(ACCOUNT)/$(IMAGE):$(VERSION) npm run serve -- $(DECK)
 
 stop: ## Stops the served deck
 	-docker rm -f $(IMAGE)

@@ -1,0 +1,59 @@
+{
+  "title": "Sample Deck",
+  "slides": [
+    { "title": "Sample Deck" },
+    {
+      "title": "Lines",
+      "blocks": [
+        "Placeholder lead line.",
+        "Placeholder note line.",
+        "Placeholder statement line.",
+        "Placeholder note line."
+      ]
+    },
+    {
+      "title": "Beats",
+      "blocks": [
+        "Placeholder lead line, on screen from the start.",
+        { "beat": "Placeholder note line, the second beat." },
+        { "beat": "Placeholder statement line, the third beat." }
+      ]
+    },
+    {
+      "title": "Columns",
+      "blocks": [
+        {
+          "columns": [
+            ["Placeholder line on the left.", "Placeholder note line."],
+            ["Placeholder line on the right.", "Placeholder note line."]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Placed",
+      "blocks": [
+        { "placed": [0, 0], "statement": "Center" },
+        { "placed": [1.4, -0.6], "note": "Right and below" }
+      ]
+    },
+    {
+      "title": "Result",
+      "blocks": [
+        {
+          "timeline": {
+            "rows": [
+              {
+                "title": "Placeholder row",
+                "says": ["Placeholder caption, explaining the slide as it moves."],
+                "steps": [["Step", 3], ["", 1, "orange"]],
+                "total": "4 steps"
+              }
+            ]
+          }
+        },
+        { "result": { "number": "12", "line": "placeholder result line", "takeaway": "Placeholder takeaway" } }
+      ]
+    }
+  ]
+}

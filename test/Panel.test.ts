@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Panel from '../decks/logical-flow/components/Panel.vue'
+import Panel from '../template/components/Panel.vue'
 
 const animation = (panel: ReturnType<typeof mount>, selector: string) =>
   (panel.find(selector).element as HTMLElement).style.animation

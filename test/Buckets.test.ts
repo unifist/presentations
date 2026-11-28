@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Buckets from '../decks/logical-flow/components/Buckets.vue'
+import Buckets from '../template/components/Buckets.vue'
 
 const style = (element: Element) => (element as HTMLElement).style
 

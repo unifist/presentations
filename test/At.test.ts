@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import At from '../theme/components/At.vue'
+import At from '../template/components/At.vue'
 
 test('At', () => {
   const placed = mount(At, { props: { x: 16 / 9, y: 1 }, slots: { default: 'placed' } })
