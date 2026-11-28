@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import SlideTop from '../theme/slide-top.vue'
+import SlideTop from '../template/slide-top.vue'
 
 function slide($page: number) {
   return mount(SlideTop, { global: { mocks: { $page, $slidev: { configs: { title: 'Sample Deck' } } } } })

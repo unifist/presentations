@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Chain from '../decks/logical-flow/components/Chain.vue'
+import Chain from '../template/components/Chain.vue'
 
 test('Chain', () => {
   const chain = mount(Chain, { props: { links: [['Issue', 'Something wrong.'], ['Solution', 'Resolving.']] } })

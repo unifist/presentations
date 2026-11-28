@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { fade, motion } from '../theme/lib/motion'
+import { fade, motion } from '../template/lib/motion'
 
 test('motion', () => {
   expect(motion('wipe', 1.6, 11)).toBe('wipe 1.6s ease-out 11s both')

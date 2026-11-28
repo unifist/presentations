@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Pile from '../decks/logical-flow/components/Pile.vue'
+import Pile from '../template/components/Pile.vue'
 
 const cells = (pile: ReturnType<typeof mount>) => pile.findAll('.pile > div').map(cell => {
   const { background, animation } = (cell.element as HTMLElement).style

@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Bucket from '../decks/logical-flow/components/Bucket.vue'
+import Bucket from '../template/components/Bucket.vue'
 
 test('Bucket', () => {
   const bucket = mount(Bucket, { props: { at: 9.4, x: 24, y: -12, pad: 10 }, slots: { default: 'inside' } })

@@ -1,6 +1,6 @@
 <!-- The outline of a Bucket around what's in it -->
 <script setup lang="ts">
-import { fade } from '../../../theme/lib/motion'
+import { fade } from '../lib/motion'
 
 withDefaults(defineProps<{ at?: number, x?: number, y?: number, pad?: number }>(), { at: undefined, x: 10, y: -10, pad: 8 })
 </script>

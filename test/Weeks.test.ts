@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Weeks from '../decks/logical-flow/components/Weeks.vue'
+import Weeks from '../template/components/Weeks.vue'
 
 const style = (element: Element) => (element as HTMLElement).style
 const places = (found: { element: Element }[]) =>
@@ -38,4 +38,18 @@ test('Weeks', () => {
     ['12', '442px', 'fadeIn 0.4s ease-out 3.9s both']
   ])
   expect(spark.find('.week-name').text()).toBe('Spark Bucket')
+  expect(spark.find('.added').exists()).toBe(false)
+
+  // A line marks where it was added
+  const marked = mount(Weeks, {
+    props: {
+      weeks: [['Week 1', 3, 1], ['Week 2', 6, 1.6], ['Week 3', 9, 2.2], ['Week 4', 0, 3.4]],
+      gap: 140,
+      spark: { name: 'Spark Bucket', x: 920, grows: [], added: ['Added', 2.8] }
+    }
+  })
+
+  expect([style(marked.find('.added-line').element).left, style(marked.find('.added').element).left]).toEqual(['477px', '489px'])
+  expect(marked.find('.added').text()).toBe('Added')
+  expect(style(marked.find('.added').element).animation).toBe('fadeIn 0.8s ease-out 2.8s both')
 })

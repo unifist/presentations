@@ -4,7 +4,7 @@
 -->
 <script setup lang="ts">
 import { computed } from 'vue'
-import { fade } from '../../../theme/lib/motion'
+import { fade } from '../lib/motion'
 import { counts, type Item } from '../lib/counter'
 
 export interface Holding {

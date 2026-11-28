@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { counts } from '../decks/logical-flow/lib/counter'
+import { counts } from '../template/lib/counter'
 
 test('counts', () => {
   // The first ones are what's there to start, then each time anything comes or goes is a new count

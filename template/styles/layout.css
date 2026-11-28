@@ -1,4 +1,4 @@
-/* Where things go. Layouts are Slidev's own, this places them on the canvas. */
+/* Where things go on the canvas */
 .slidev-page {
   background: var(--unum-background);
   color: var(--unum-white);
@@ -13,18 +13,11 @@
   padding: var(--unum-body-top) calc(100% - var(--unum-margin) - var(--unum-body-width)) 0 var(--unum-margin);
 }
 
-.slidev-layout.default,
-.slidev-layout .col-left,
-.slidev-layout .col-right {
+.slidev-layout.default {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: var(--unum-gap);
-}
-
-.slidev-layout.two-columns {
-  column-gap: var(--unum-margin);
-  padding-right: var(--unum-margin);
 }
 
 .slidev-layout h1 {

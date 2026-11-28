@@ -1,4 +1,4 @@
-/* Where Logical Flow's own pictures and words go */
+/* Where the pictures and their words go */
 
 /* Words beside the spine */
 .slidev-layout.beside {
@@ -220,7 +220,6 @@
 .slidev-layout .added-line {
   position: absolute;
   top: 300px;
-  left: 477px;
   height: 330px;
   border-left: 2px dashed var(--unum-green);
 }
@@ -228,7 +227,6 @@
 .slidev-layout .added {
   position: absolute;
   top: 300px;
-  left: 489px;
   color: var(--unum-green);
   font-size: 20px;
   font-weight: 600;
@@ -247,3 +245,18 @@
 }
 
 .slidev-layout .bucket-flash { border-bottom-color: var(--unum-white); opacity: 0 }
+
+/* Two columns of lines */
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--unum-margin);
+  width: 1120px;
+}
+
+.slidev-layout .columns :is(.col-left, .col-right) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--unum-gap);
+}

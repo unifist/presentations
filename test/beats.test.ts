@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import { effectScope, nextTick, ref } from 'vue'
-import { useBeats } from '../theme/lib/beats'
+import { useBeats } from '../template/lib/beats'
 
 // Slidev's navigation, with a record of each go and whether motion was held while it happened
 function fakeNav(clicks = 0) {

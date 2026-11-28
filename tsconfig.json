@@ -7,9 +7,10 @@
     "types": ["node"],
     "strict": true,
     "noEmit": true,
+    "allowImportingTsExtensions": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
-    "paths": { "@slidev/client": ["./theme/types/slidev-client.d.ts"] }
+    "paths": { "@slidev/client": ["./template/types/slidev-client.d.ts"] }
   },
-  "include": ["theme/**/*.ts", "theme/**/*.vue", "decks/**/*.ts", "decks/**/*.vue", "test/**/*.ts"]
+  "include": ["template/**/*.ts", "template/**/*.vue", "test/**/*.ts"]
 }

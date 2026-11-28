@@ -1,6 +1,6 @@
 <!-- One way of doing a search: its heading, the piles, and the steps it takes -->
 <script setup lang="ts">
-import { fade } from '../../../theme/lib/motion'
+import { fade } from '../lib/motion'
 
 defineProps<{
   x: number

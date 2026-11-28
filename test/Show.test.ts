@@ -1,6 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { expect, test } from 'vitest'
-import Show from '../theme/components/Show.vue'
+import Show from '../template/components/Show.vue'
 
 test('Show', () => {
   const shown = mount(Show, { props: { at: 0.6, until: 6 }, slots: { default: 'timed' } })

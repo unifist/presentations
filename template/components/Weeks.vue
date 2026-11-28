@@ -1,16 +1,17 @@
 <!--
   A bar a week: ten regular Issues with the unsolved ones on top, and the steps a search takes.
-  A week is [name, unsolved, at]. A spark Bucket piles up beside them, a [count, at] each time it grows.
+  A week is [name, unsolved, at]. A spark Bucket piles up beside them, a [count, at] each time it grows, with a line
+  marking the week it was `added`.
 -->
 <script setup lang="ts">
 import { computed } from 'vue'
-import { fade, motion } from '../../../theme/lib/motion'
+import { fade, motion } from '../lib/motion'
 
 const props = withDefaults(defineProps<{
   weeks: [string, number, number][]
   gap?: number
   note?: string
-  spark?: { name: string, x: number, grows: [number, number][] }
+  spark?: { name: string, x: number, grows: [number, number][], added?: [string, number] }
 }>(), { gap: 180, note: undefined, spark: undefined })
 
 // The bottom of every bar, ten high an Issue
@@ -22,6 +23,9 @@ const bars = computed(() => props.weeks.map(([name, unsolved, at], index) => ({
   at,
   left: `${80 + props.gap * index}px`
 })))
+
+// Just before the first week with nothing unsolved
+const mark = computed(() => 80 + props.gap * props.weeks.findIndex(([, unsolved]) => !unsolved) - 23)
 
 const piled = computed(() => {
   let below = 0
@@ -67,6 +71,10 @@ const piled = computed(() => {
       <div class="week-name" :style="{ left: bar.left }">{{ bar.name }}</div>
     </template>
     <template v-if="spark">
+      <template v-if="spark.added">
+        <div class="added-line" :style="{ left: `${mark}px`, animation: fade(spark.added[1]) }" />
+        <div class="added" :style="{ left: `${mark + 12}px`, animation: fade(spark.added[1]) }">{{ spark.added[0] }}</div>
+      </template>
       <template v-for="part in piled" :key="part.count">
         <div
           class="week-spark"

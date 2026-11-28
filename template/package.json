@@ -1,6 +1,7 @@
 {
   "name": "slidev-theme-unum",
   "private": true,
+  "type": "module",
   "keywords": ["slidev-theme"],
   "engines": {
     "slidev": ">=53.1.0"

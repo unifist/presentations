@@ -4,6 +4,17 @@ All notable changes to this project are documented here, following [Keep a Chang
 
 ## [Unreleased]
 
+### Changed
+
+- A deck is now one JSON file, `decks/<name>/deck.json`, drawn by one template, `template/`. Positions, sizes and timing
+  are worked out by the template, so some Logical Flow Slides move a little differently than before.
+- Logical Flow's pieces and rules moved into the template and the format doc.
+- `make serve` follows the deck's file as it's saved.
+
+### Fixed
+
+- The warning about the Vite config when serving.
+
 ### Added
 
 - The presentation format, revised from unum's to cover any deck, in `docs/presentation-format.md`.
