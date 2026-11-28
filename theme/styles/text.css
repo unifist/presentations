@@ -1,0 +1,105 @@
+/* Text roles. These are the only sizes. */
+.slidev-layout h1 {
+  font-size: var(--unum-title);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.slidev-layout.cover h1 {
+  font-size: var(--unum-cover);
+  line-height: 0.98;
+}
+
+/* Lines of text alternate: white statements and grey notes, and the first statement is the lead */
+.slidev-layout p {
+  margin: 0;
+  color: var(--unum-white);
+  font-size: var(--unum-statement);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.slidev-layout p:first-of-type {
+  font-size: var(--unum-lead);
+  line-height: 1.2;
+}
+
+.slidev-layout p:nth-of-type(even) {
+  color: var(--unum-grey);
+  font-size: var(--unum-note);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.slidev-layout li {
+  font-size: var(--unum-note);
+  line-height: 1.4;
+}
+
+/* Roles named outright, wherever the line falls */
+.slidev-layout :is(p, div, span).lead {
+  color: var(--unum-white);
+  font-size: var(--unum-lead);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.slidev-layout :is(p, div, span).statement {
+  color: var(--unum-white);
+  font-size: var(--unum-statement);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.slidev-layout :is(p, div, span).note {
+  color: var(--unum-grey);
+  font-size: var(--unum-note);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.slidev-page .label {
+  color: var(--unum-grey);
+  font-size: var(--unum-label);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.slidev-layout :is(p, div).caption {
+  position: absolute;
+  top: var(--unum-caption-top);
+  left: var(--unum-margin);
+  color: var(--unum-white);
+  font-size: var(--unum-caption);
+  font-weight: 400;
+}
+
+.slidev-layout div.result {
+  position: absolute;
+  top: var(--unum-result-top);
+  left: var(--unum-margin);
+  display: flex;
+  align-items: baseline;
+  gap: var(--unum-gap);
+  color: var(--unum-grey);
+  font-size: var(--unum-result);
+}
+
+.slidev-layout div.result strong {
+  font-size: var(--unum-result-number);
+  line-height: 1;
+}
+
+.slidev-layout :is(p, div, span).takeaway {
+  color: var(--unum-white);
+  font-size: var(--unum-takeaway);
+  font-weight: 700;
+}
+
+/* Color means: green growth, red failure, orange action, blue completion, yellow process, purple harvest */
+.slidev-page .green { color: var(--unum-green); }
+.slidev-page .red { color: var(--unum-red); }
+.slidev-page .orange { color: var(--unum-orange); }
+.slidev-page .blue { color: var(--unum-blue); }
+.slidev-page .yellow { color: var(--unum-yellow); }
+.slidev-page .purple { color: var(--unum-purple); }

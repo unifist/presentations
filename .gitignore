@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+.slidev/
+components.d.ts
+.DS_Store
