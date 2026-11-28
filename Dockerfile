@@ -12,3 +12,4 @@ COPY tsconfig.json eslint.config.js vitest.config.ts ./
 COPY template template
 COPY decks decks
 COPY test test
+COPY Jenkinsfile Makefile VERSION CHANGELOG.md ./

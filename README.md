@@ -35,10 +35,19 @@ make lint
 ```
 
 ```bash
+make setup
+```
+
+```bash
 make dist
 ```
 
-`make dist` builds every deck into `dist/`. `make` lists every target. Rebuild the image after changing `package.json`.
+`make setup` checks every deck builds from a clean install, and `make dist` builds them into `dist/`. `make` lists every target. Rebuild the image after changing `package.json`.
+
+## Versions
+
+Every pull request raises `VERSION` (in `package.json` and `package-lock.json` too) and says what changed in
+`CHANGELOG.md`. Jenkins runs `build`, `test`, `lint` and `setup` on every push, and tags the version on `main`.
 
 ## A new deck
 
