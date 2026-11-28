@@ -31,9 +31,20 @@
   line-height: 1.4;
 }
 
+.slidev-layout ul {
+  margin: 0;
+  padding-left: 36px;
+  list-style: disc;
+}
+
 .slidev-layout li {
+  margin: 0 0 12px;
   font-size: var(--unum-note);
-  line-height: 1.4;
+  line-height: 1.35;
+}
+
+.slidev-layout strong {
+  font-weight: 600;
 }
 
 /* Roles named outright, wherever the line falls */
@@ -41,6 +52,9 @@
   color: var(--unum-white);
   font-size: var(--unum-lead);
   font-weight: 600;
+}
+
+.slidev-layout :is(p, div).lead {
   line-height: 1.2;
 }
 
@@ -48,6 +62,9 @@
   color: var(--unum-white);
   font-size: var(--unum-statement);
   font-weight: 600;
+}
+
+.slidev-layout :is(p, div).statement {
   line-height: 1.25;
 }
 
@@ -55,6 +72,9 @@
   color: var(--unum-grey);
   font-size: var(--unum-note);
   font-weight: 400;
+}
+
+.slidev-layout :is(p, div).note {
   line-height: 1.4;
 }
 
@@ -65,13 +85,55 @@
   text-transform: uppercase;
 }
 
-.slidev-layout :is(p, div).caption {
+/* Words that go with a picture sit where the picture leaves room */
+.slidev-layout :is(p, div):is(.caption, .claim, .aside) {
   position: absolute;
   top: var(--unum-caption-top);
   left: var(--unum-margin);
+  width: 1120px;
+  margin: 0;
   color: var(--unum-white);
   font-size: var(--unum-caption);
   font-weight: 400;
+  line-height: 1.35;
+}
+
+.slidev-layout :is(p, div).caption.lower {
+  top: 262px;
+}
+
+.slidev-layout :is(p, div).claim {
+  font-size: var(--unum-claim);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.slidev-layout :is(p, div).aside {
+  top: 232px;
+  color: var(--unum-grey);
+  font-size: var(--unum-aside);
+}
+
+.slidev-layout :is(p, div).lede {
+  color: var(--unum-grey);
+  font-size: var(--unum-note);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.slidev-layout :is(p, div).closing {
+  position: absolute;
+  top: 584px;
+  left: var(--unum-margin);
+  width: 1120px;
+  color: var(--unum-white);
+  font-size: var(--unum-closing);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.slidev-layout :is(p, div).italic {
+  font-style: italic;
 }
 
 .slidev-layout div.result {
@@ -80,7 +142,7 @@
   left: var(--unum-margin);
   display: flex;
   align-items: baseline;
-  gap: var(--unum-gap);
+  gap: 20px;
   color: var(--unum-grey);
   font-size: var(--unum-result);
 }
@@ -90,16 +152,76 @@
   line-height: 1;
 }
 
+.slidev-layout div.result.minor {
+  gap: 16px;
+  font-size: var(--unum-minor);
+}
+
+.slidev-layout div.result.minor strong {
+  font-size: var(--unum-minor-number);
+}
+
 .slidev-layout :is(p, div, span).takeaway {
   color: var(--unum-white);
   font-size: var(--unum-takeaway);
-  font-weight: 700;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.slidev-layout div.result-takeaway {
+  position: absolute;
+}
+
+/* Read aloud, never seen */
+.slidev-layout .unum-alt {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.slidev-layout .unum-legend {
+  display: flex;
+  gap: 18px;
+  color: var(--unum-grey);
+  font-size: var(--unum-detail);
+}
+
+.slidev-layout .unum-legend.top-right {
+  position: absolute;
+  top: 52px;
+  left: 640px;
+  width: 560px;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.slidev-layout .unum-legend.bottom {
+  position: absolute;
+  top: 662px;
+  left: var(--unum-margin);
+  gap: 22px;
+}
+
+.slidev-layout .unum-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.slidev-layout .unum-key i {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
 }
 
 /* Color means: green growth, red failure, orange action, blue completion, yellow process, purple harvest */
-.slidev-page .green { color: var(--unum-green); }
-.slidev-page .red { color: var(--unum-red); }
-.slidev-page .orange { color: var(--unum-orange); }
-.slidev-page .blue { color: var(--unum-blue); }
-.slidev-page .yellow { color: var(--unum-yellow); }
-.slidev-page .purple { color: var(--unum-purple); }
+.slidev-page .green.green { color: var(--unum-green); }
+.slidev-page .red.red { color: var(--unum-red); }
+.slidev-page .orange.orange { color: var(--unum-orange); }
+.slidev-page .blue.blue { color: var(--unum-blue); }
+.slidev-page .yellow.yellow { color: var(--unum-yellow); }
+.slidev-page .purple.purple { color: var(--unum-purple); }

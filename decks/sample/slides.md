@@ -75,6 +75,6 @@ Placeholder note line.
 
 <v-click>
 
-<div class="result"><strong class="green">12</strong><span>placeholder result line</span><span class="takeaway">Placeholder takeaway</span></div>
+<Result number="12" takeaway="Placeholder takeaway">placeholder result line</Result>
 
 </v-click>

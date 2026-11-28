@@ -15,3 +15,9 @@
 .unum-still .slidev-page .slidev-vclick-target {
   transition: none;
 }
+
+/* What moves on its own */
+@keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
+@keyframes fadeOut { from { opacity: 1 } to { opacity: 0 } }
+@keyframes wipe { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0 0 0 0) } }
+@keyframes growUp { from { transform: scaleY(0) } to { transform: scaleY(1) } }

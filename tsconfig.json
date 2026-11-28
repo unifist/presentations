@@ -11,5 +11,5 @@
     "resolveJsonModule": true,
     "paths": { "@slidev/client": ["./theme/types/slidev-client.d.ts"] }
   },
-  "include": ["theme/**/*.ts", "theme/**/*.vue", "test/**/*.ts"]
+  "include": ["theme/**/*.ts", "theme/**/*.vue", "decks/**/*.ts", "decks/**/*.vue", "test/**/*.ts"]
 }
