@@ -6,6 +6,10 @@ export interface Slide {
   title: string
   blocks?: Block[]
   close?: boolean
+  // Set above the title in place of the deck's title
+  label?: string
+  // Speaker notes
+  notes?: string
 }
 
 export interface Deck {
@@ -18,12 +22,16 @@ const written = (value: unknown) => JSON.stringify(value).replace(/---/g, '-\\u0
 
 // The deck as Slidev takes it: every Slide is the page layout, with its data in the frontmatter. JSON is YAML.
 export function markdown({ title, slides }: Deck) {
+  // A comment ends a Slide's notes, so dashes in them are spaced out
+  const noted = (notes: string) => ['', '<!--', notes.replace(/-(?=-)/g, '- '), '-->']
+
   return slides.map((slide, index) => [
     '---',
     ...(index ? [`title: ${written(slide.title)}`] : ['theme: ../../template', `title: ${written(title)}`]),
     'layout: page',
     `slide: ${written(slide)}`,
     '---',
+    ...(slide.notes ? noted(slide.notes) : []),
     ''
   ].join('\n')).join('\n')
 }

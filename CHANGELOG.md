@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented here, following [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.3.0] - 2026-11-28
+
+### Added
+
+- The Gift of The Machine as a deck, in the standard style: 25 slides with their speaker notes. Its "Read aloud" isn't
+  here yet.
+- Slides can have a `label` and `notes`.
+- `figures`, `facts`, `change`, `numbered`, `source` and `sources` pieces, and `columns` take any number.
+
 ## [0.2.0] - 2026-11-27
 
 ### Changed

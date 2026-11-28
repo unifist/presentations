@@ -271,6 +271,35 @@ test('plan', () => {
 
   expect(drained.items.map(item => [item.piece, item.props!.at])).toEqual([['Show', 0.3], ['Show', 1], ['Buckets', undefined]])
 
+  // Pieces that hold a lot set the whole Slide denser, even from inside a column
+  const dense = plan({
+    title: 'Dense',
+    blocks: [
+      { figures: [['a', 'b', 'c']] }, { columns: [['x'], [{ facts: [['d', 'e']] }], ['y']] }, { source: 'f' },
+      { sources: [['g', 'h']] }, { numbered: [['1', 'i']] }, { change: ['j', 'k', 'l', 'm'] }
+    ]
+  })
+
+  expect(dense.classes).toEqual(['default', 'dense'])
+  expect(dense.items.map(item => [item.piece, item.props])).toEqual([
+    ['Figures', { items: [['a', 'b', 'c']] }], ['columns', undefined], ['Source', { text: 'f' }],
+    ['Sources', { items: [['g', 'h']] }], ['Numbered', { items: [['1', 'i']] }],
+    ['Change', { heading: 'j', before: 'k', after: 'l', text: 'm' }]
+  ])
+  expect(dense.items[1].children!.map(column => column.piece)).toEqual(['column', 'column', 'column'])
+  expect(dense.items[1].children![1].children![0].piece).toBe('Facts')
+  expect(plan({ title: 'Nested', blocks: [{ columns: [[{ facts: [] }]] }] }).classes).toContain('dense')
+
+  // So do three columns or more, while two don't
+  expect(plan({ title: 'Three', blocks: [{ columns: [['a'], ['b'], ['c']] }] }).classes).toContain('dense')
+  expect(plan({ title: 'Two', blocks: [{ columns: [['a'], ['b']] }] }).classes).not.toContain('dense')
+
+  // A cover with words under its title lets the title push them down
+  expect(plan({ title: 'Cover', blocks: ['Words'] }, true).classes).toEqual(['cover', 'long'])
+
+  // A title too long for one line pushes the rest down
+  expect(plan({ title: 'You were born holding all twelve bones, and paid nothing' }).classes).toEqual(['default', 'long'])
+
   // A name that's no piece says which Slide it's on
   expect(() => plan({ title: 'Bad', blocks: [{ nope: 1 }] })).toThrow('Bad: no piece named nope')
 })

@@ -1,0 +1,169 @@
+/* Slides that hold a lot: columns of figures, facts and sources */
+
+/* Smaller lines, still alternating white and grey */
+.slidev-layout.dense p,
+.slidev-layout.dense p:first-of-type {
+  color: var(--unum-white);
+  font-size: var(--unum-aside);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.slidev-layout.dense p:nth-of-type(even) {
+  color: var(--unum-grey);
+}
+
+/* A title too long for one line pushes the rest down */
+.slidev-layout.long {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--unum-gap);
+  padding-top: var(--unum-title-top);
+}
+
+.slidev-layout.long h1 {
+  position: static;
+  width: var(--unum-body-width);
+}
+
+.columns {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  column-gap: var(--unum-margin);
+  width: 1120px;
+}
+
+.slidev-layout .columns .column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--unum-gap);
+}
+
+.figures {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  column-gap: 40px;
+  width: 1120px;
+}
+
+.figure-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.figure-heading,
+.fact-heading {
+  color: var(--unum-grey);
+  font-size: var(--unum-heading);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.figure {
+  font-size: var(--unum-result-number);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.figures.words .figure {
+  font-size: var(--unum-minor-number);
+}
+
+.figure-text,
+.fact-text {
+  font-size: var(--unum-small);
+  line-height: 1.3;
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* A colored column or fact is colored all through */
+.slidev-page :is(.figure-column, .fact):is(.red, .green, .orange, .blue, .yellow, .purple) * {
+  color: inherit;
+}
+
+.slidev-layout .source {
+  position: absolute;
+  bottom: 24px;
+  left: var(--unum-margin);
+  max-width: 760px;
+  color: var(--unum-grey);
+  font-size: var(--unum-detail);
+  font-style: italic;
+  line-height: 1.3;
+}
+
+/* What's emphasized inside italics stands upright */
+.slidev-layout .source em {
+  font-style: normal;
+}
+
+.numbered {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 36px 40px;
+  width: 1120px;
+}
+
+.numbered-entry {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+
+.number {
+  color: var(--unum-faint);
+  font-size: var(--unum-aside);
+}
+
+.numbered-name {
+  font-size: var(--unum-note);
+  font-weight: 600;
+}
+
+.sources {
+  width: 1120px;
+  columns: 2;
+  column-gap: var(--unum-margin);
+  color: var(--unum-grey);
+  font-size: var(--unum-heading);
+  line-height: 1.35;
+}
+
+.sources-entry {
+  margin-bottom: 10px;
+  break-inside: avoid;
+}
+
+.sources strong {
+  color: var(--unum-white);
+}
+
+.change-figures {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  font-size: var(--unum-result-number);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.change-arrow {
+  color: var(--unum-grey);
+  font-size: var(--unum-statement);
+}

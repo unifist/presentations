@@ -9,7 +9,8 @@ One template draws every deck, and a deck is one JSON file. [The format](docs/pr
 | `template/` | The one template: styles, pieces, timing, keys and the build step |
 | `docs/presentation-format.md` | The standard |
 
-The decks: `logical-flow`, the Unifist Unum Logical Flow, and `sample`, which shows the format.
+The decks: `logical-flow`, the Unifist Unum Logical Flow; `gift-of-the-machine`, The Gift of The Machine; and `sample`,
+which shows the format.
 
 ## Working on it
 

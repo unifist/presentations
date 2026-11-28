@@ -281,10 +281,20 @@ const renamed = (names: Data = {}) =>
 
 const has = (blocks: Block[], key: string) => blocks.some(block => typeof block === 'object' && key in block)
 
+// Pieces that hold a lot, wherever they are on the Slide
+const heavy = (blocks: Block[]): boolean => blocks.some(block => typeof block === 'object' && (
+  ['figures', 'facts', 'change', 'numbered', 'sources'].some(key => key in block) ||
+  ((block as Data).columns?.length > 2 || ((block as Data).columns?.some(heavy) ?? false))
+))
+
+// Past this many letters a title takes more than one line
+const LONG = 40
+
 export function plan({ title, blocks = [], close }: Slide, cover = false): { classes: string[], items: Item[] } {
   const lines = blocks.some(block => typeof block === 'string')
-  const classes = cover ? ['cover'] : ['default', ...Object.entries({
-    close, beside: has(blocks, 'spine') && lines, turn: has(blocks, 'turn'), mosaic: has(blocks, 'intro')
+  const classes = cover ? ['cover', ...(lines ? ['long'] : [])] : ['default', ...Object.entries({
+    close, beside: has(blocks, 'spine') && lines, turn: has(blocks, 'turn'), mosaic: has(blocks, 'intro'),
+    dense: heavy(blocks), long: title.length > LONG
   }).filter(([, is]) => is).map(([name]) => name)]
   const claimed = has(blocks, 'claim')
   const results = blocks.filter(block => typeof block === 'object' && 'result' in block).length
@@ -337,9 +347,19 @@ export function plan({ title, blocks = [], close }: Slide, cover = false): { cla
       case 'columns':
         return [{
           piece: 'columns',
-          children: value.map((column: Block[], index: number) =>
-            ({ piece: 'column', class: index ? 'col-right' : 'col-left', children: column.flatMap(piece) }))
+          children: value.map((column: Block[]) => ({ piece: 'column', children: column.flatMap(piece) }))
         }]
+      case 'figures':
+      case 'facts':
+      case 'sources':
+      case 'numbered':
+        return [{ piece: key[0].toUpperCase() + key.slice(1), props: { items: value } }]
+      case 'change': {
+        const [heading, before, after, text] = value
+        return [{ piece: 'Change', props: { heading, before, after, text } }]
+      }
+      case 'source':
+        return [{ piece: 'Source', props: { text: value } }]
       case 'turn':
         return [{ piece: 'turn', turn: value }]
       case 'chain':
